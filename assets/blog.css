@@ -73,7 +73,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--text); outline-
 .button, .press button { display: inline-flex; align-items: center; gap: 8px; padding: 11px 18px; border: 1px solid var(--line); border-radius: 999px; background: var(--button); color: var(--text); font: inherit; font-size: .95rem; font-weight: 550; text-decoration: none; cursor: pointer; transition: border-color .15s; }
 .button:hover, .press button:hover { border-color: var(--text); }
 .button svg { width: 13px; height: 13px; flex: none; }
-.cta { margin: 28px 0 0; }
+.cta { display: flex; flex-wrap: wrap; gap: 10px; margin: 28px 0 0; }
 .cta .button { padding: 14px 24px; border-color: var(--text); background: var(--text); color: var(--bg); font-size: 1.02rem; }
 
 .gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 20px 14px; margin: 44px 0 0; }

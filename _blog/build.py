@@ -3,12 +3,15 @@
 
     python3 _blog/build.py           write the pages
     python3 _blog/build.py --check   fail if the committed pages differ from the sources
+    python3 _blog/build.py --drafts --out DIR   write the pages, drafts included, into DIR to look at them
+
+A post whose post.json says "draft": true is left out of the site until that line is removed.
 
 A post is a folder _blog/posts/<slug>/ holding post.json (what every language shares:
 date, images, download link) and one <lang>.html per language. A language file starts
 with an HTML comment holding a JSON object (title, deck, ...) and the article body follows.
-When the images carry text, a language file sets its own "gallery" and "kit" in that
-object, and they replace the ones in post.json for that language.
+When the images carry text, a language file sets its own "hero", "gallery" and "kit" in
+that object, and they replace the ones in post.json for that language.
 
 English lives at /blog/ and /blog/<slug>/, every other language at /blog/<lang>/ and
 /blog/<lang>/<slug>/. The folder name starts with "_" so GitHub Pages does not publish it.
@@ -42,7 +45,7 @@ LANGS = {
         "press_note": "You may republish the text and images on this page, in full or in part, with or without changes. No permission needed.",
         "copy_text": "Copy text", "copy_rich": "Copy with formatting", "copied": "Copied",
         "kit": "Download images (ZIP)", "press_contact": "Press contact",
-        "all_posts": "All posts", "feed": "Feed", "privacy": "Privacy policies",
+        "all_posts": "All posts", "feed": "Feed", "privacy": "Privacy policies", "get": "Get it on {store}",
     },
     "ko": {
         "name": "한국어", "tag": "ko", "og": "ko_KR",
@@ -55,7 +58,7 @@ LANGS = {
         "press_note": "이 페이지의 글과 이미지는 전부 또는 일부를, 고쳐서도 자유롭게 옮겨 실을 수 있습니다. 따로 허락받지 않아도 됩니다.",
         "copy_text": "글 복사", "copy_rich": "서식 포함 복사", "copied": "복사했습니다",
         "kit": "이미지 내려받기 (ZIP)", "press_contact": "보도 문의",
-        "all_posts": "전체 글", "feed": "피드", "privacy": "개인정보 처리방침",
+        "all_posts": "전체 글", "feed": "피드", "privacy": "개인정보 처리방침", "get": "{store}에서 받기",
     },
     "pt-br": {
         "name": "Português", "tag": "pt-BR", "og": "pt_BR",
@@ -70,7 +73,7 @@ LANGS = {
         "press_note": "O texto e as imagens desta página podem ser reproduzidos livremente, no todo ou em parte, com ou sem alterações. Não é preciso pedir autorização.",
         "copy_text": "Copiar texto", "copy_rich": "Copiar com formatação", "copied": "Copiado",
         "kit": "Baixar imagens (ZIP)", "press_contact": "Contato para a imprensa",
-        "all_posts": "Todos os textos", "feed": "Feed", "privacy": "Políticas de privacidade",
+        "all_posts": "Todos os textos", "feed": "Feed", "privacy": "Políticas de privacidade", "get": "Baixar na {store}",
     },
     "ja": {
         "name": "日本語", "tag": "ja", "og": "ja_JP",
@@ -83,7 +86,7 @@ LANGS = {
         "press_note": "このページの文章と画像は、全部または一部を、改変の有無にかかわらず自由に転載できます。許可は不要です。",
         "copy_text": "テキストをコピー", "copy_rich": "書式付きでコピー", "copied": "コピーしました",
         "kit": "画像をダウンロード (ZIP)", "press_contact": "報道関係のお問い合わせ",
-        "all_posts": "記事一覧", "feed": "フィード", "privacy": "プライバシーポリシー",
+        "all_posts": "記事一覧", "feed": "フィード", "privacy": "プライバシーポリシー", "get": "{store}で入手",
     },
     "es": {
         "name": "Español", "tag": "es", "og": "es_ES",
@@ -98,13 +101,13 @@ LANGS = {
         "press_note": "El texto y las imágenes de esta página se pueden reproducir libremente, en todo o en parte, con o sin cambios. No hace falta pedir permiso.",
         "copy_text": "Copiar texto", "copy_rich": "Copiar con formato", "copied": "Copiado",
         "kit": "Descargar imágenes (ZIP)", "press_contact": "Contacto de prensa",
-        "all_posts": "Todos los textos", "feed": "Feed", "privacy": "Políticas de privacidad",
+        "all_posts": "Todos los textos", "feed": "Feed", "privacy": "Políticas de privacidad", "get": "Descargar en {store}",
     },
 }
 
-LANG_KEYS = ["kicker", "title", "deck", "description", "hero_alt", "cta", "captions", "facts", "about"]
-POST_KEYS = ["date", "hero", "cta_url"]
-PER_LANG = ["gallery", "kit"]  # from post.json unless the language file sets its own
+LANG_KEYS = ["kicker", "title", "deck", "description", "hero_alt", "captions", "facts", "about"]
+POST_KEYS = ["date", "stores"]  # stores: [[store name, link], ...], one download button each
+PER_LANG = ["hero", "gallery", "kit"]  # from post.json unless the language file sets its own
 
 PRIVACY = [("/ccc_privacy.html", "Cotton Candy Camera"), ("/mcare-privacy.html", "Pill Reminder Max"),
            ("/sungong-timer-privacy.html", "Solid Study"), ("/tela-fofa-privacy.html", "Tela Fofa")]
@@ -170,12 +173,14 @@ def plain(fragment):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
 
 
-def load_posts():
+def load_posts(drafts):
     posts = []
     for folder in sorted(POSTS.iterdir()):
         if not folder.is_dir():
             continue
         post = json.loads((folder / "post.json").read_text(encoding="utf-8"))
+        if post.get("draft") and not drafts:
+            continue
         missing = [key for key in POST_KEYS if key not in post]
         if missing:
             fail(f"{folder.name}/post.json is missing {missing}")
@@ -288,8 +293,10 @@ def article_page(post, lang):
     slug = post["slug"]
     url = blog_url(lang, slug)
     urls = {other: blog_url(other, slug) for other in post["langs"]}
-    hero = post["hero"]
+    hero = a["hero"]
     date = long_date(lang, post["date"])
+    buttons = "".join(f'<a class="button" href="{link}">{esc(t["get"].format(store=store))} {ARROW}</a>'
+                      for store, link in post["stores"])
 
     facts_html = "".join(f"<div><dt>{esc(label)}</dt><dd>{value}</dd></div>" for label, value in a["facts"])
     gallery = "".join(
@@ -344,7 +351,7 @@ def article_page(post, lang):
       <div class="body">
 {a['body']}
       </div>
-      <p class="cta"><a class="button" href="{post['cta_url']}">{esc(a['cta'])} {ARROW}</a></p>
+      <p class="cta">{buttons}</p>
       <div class="gallery">{gallery}</div>
       <section class="facts">
         <h2>{esc(t['facts'])}</h2>
@@ -378,7 +385,8 @@ def index_page(lang, posts, index_langs):
     urls = {other: blog_url(other) for other in index_langs}
     items = []
     for post in posts:
-        a, hero = post["langs"][lang], post["hero"]
+        a = post["langs"][lang]
+        hero = a["hero"]
         link = blog_url(lang, post["slug"])
         items.append(f"""      <li>
         <a class="card" href="{link}">
@@ -413,7 +421,8 @@ def feed(lang, posts):
     updated = max(post.get("updated", post["date"]) for post in posts)
     entries = []
     for post in posts:
-        a, hero = post["langs"][lang], post["hero"]
+        a = post["langs"][lang]
+        hero = a["hero"]
         link = SITE + blog_url(lang, post["slug"])
         content = (f'<p><img src="{SITE}{hero["src"]}" alt="{esc(a["hero_alt"])}"></p>' + a["body"])
         entries.append(f"""  <entry>
@@ -470,8 +479,8 @@ def check_links(pages):
                 fail(f"{path} points at {target}, which does not exist")
 
 
-def build():
-    posts = load_posts()
+def build(drafts=False):
+    posts = load_posts(drafts)
     pages = {}
     index_langs = [lang for lang in LANGS if any(lang in post["langs"] for post in posts)]
     for lang in index_langs:
@@ -487,7 +496,10 @@ def build():
 
 
 def main():
-    pages = build()
+    out = Path(sys.argv[sys.argv.index("--out") + 1]).resolve() if "--out" in sys.argv else ROOT
+    pages = build(drafts="--drafts" in sys.argv)
+    if "--drafts" in sys.argv and out == ROOT:
+        fail("--drafts needs --out DIR, so that drafts are not written into the site")
     if "--check" in sys.argv:
         stale = [path for path, content in pages.items()
                  if not (ROOT / path).is_file() or (ROOT / path).read_text(encoding="utf-8") != content]
@@ -499,10 +511,10 @@ def main():
         print(f"{len(pages)} pages up to date")
         return
     for path, content in pages.items():
-        target = ROOT / path
+        target = out / path
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_text(content, encoding="utf-8")
-    print(f"wrote {len(pages)} pages")
+    print(f"wrote {len(pages)} pages to {out}")
 
 
 if __name__ == "__main__":
