@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Artify Inc. — Mobile apps for iOS and Android</title>
-<meta name="description" content="Artify Inc. makes simple, focused apps for iOS and Android, including Timestamp Camera and Pill Reminder Max.">
+<meta name="description" content="Artify Inc. makes simple, focused apps for iOS and Android, including Timestamp Camera, Pill Reminder Max and Tela Fofa.">
 <link rel="canonical" href="https://artifyapp.com/">
 <link rel="icon" type="image/png" href="/assets/favicon.png">
 <meta name="color-scheme" content="light dark">
@@ -81,6 +81,17 @@ a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-ra
 .stores a:hover { border-color: var(--text); }
 .stores svg { width: 13px; height: 13px; flex: none; }
 
+.news { padding-top: clamp(64px, 11vw, 120px); }
+.news ul { margin: 0; padding: 0; border-top: 1px solid var(--line); list-style: none; }
+.news li a { display: grid; grid-template-columns: 11em 1fr; gap: 4px 24px; padding: 18px 0; border-bottom: 1px solid var(--line); text-decoration: none; }
+.news time { color: var(--muted); }
+.news span { font-size: 1.15rem; font-weight: 600; letter-spacing: -.01em; }
+.news li a:hover span { text-decoration: underline; text-underline-offset: .18em; }
+.news .more { margin: 18px 0 0; }
+.news .more a { color: var(--muted); }
+.news .more a:hover { color: var(--text); }
+@media (max-width: 560px) { .news li a { grid-template-columns: 1fr; } }
+
 .contact { padding: clamp(72px, 13vw, 144px) 0; }
 .contact a { font-size: clamp(1.5rem, 5.4vw, 3.25rem); font-weight: 650; line-height: 1.15; letter-spacing: -.03em; overflow-wrap: anywhere; text-decoration: underline; text-decoration-thickness: .06em; text-underline-offset: .16em; text-decoration-color: var(--line); transition: text-decoration-color .15s; }
 .contact a:hover { text-decoration-color: currentColor; }
@@ -107,6 +118,7 @@ a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-ra
     </a>
     <nav aria-label="Sections">
       <a href="#apps">Apps</a>
+      <a href="/blog/">Blog</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
@@ -144,7 +156,33 @@ a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; border-ra
             </div>
           </article>
         </li>
+        <li>
+          <article class="app">
+            <img src="/assets/tela-fofa.png" alt="" width="84" height="84">
+            <p class="kind">Entertainment</p>
+            <h3>Tela Fofa</h3>
+            <p class="about">Fidget toys on your Android lock screen, every time you turn it on. In Portuguese, made for Brazil.</p>
+            <div class="stores">
+              <a href="https://play.google.com/store/apps/details?id=com.artifyinc.fidget" aria-label="Tela Fofa on Google Play">Google Play <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5"/></svg></a>
+            </div>
+          </article>
+        </li>
       </ul>
+    </section>
+
+    <section class="news" id="blog" aria-labelledby="blog-label">
+      <h2 class="label" id="blog-label">Blog</h2>
+      <ul>
+        <!-- blog:start -->
+        <li>
+          <a href="/blog/tela-fofa-launch/">
+            <time datetime="2026-12-02">December 2, 2026</time>
+            <span>Tela Fofa launches on Android, putting fidget toys on the lock screen</span>
+          </a>
+        </li>
+        <!-- blog:end -->
+      </ul>
+      <p class="more"><a href="/blog/">All posts</a></p>
     </section>
 
     <section class="contact" id="contact" aria-labelledby="contact-label">

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="pt-BR">
+  <title>Blog da Artify</title>
+  <link href="https://artifyapp.com/blog/pt-br/"/>
+  <link rel="self" href="https://artifyapp.com/blog/pt-br/feed.xml"/>
+  <id>https://artifyapp.com/blog/pt-br/</id>
+  <updated>2026-12-02T00:00:00Z</updated>
+  <author><name>Artify Inc.</name></author>
+  <entry>
+    <title>Tela Fofa chega ao Android com brinquedos antiestresse na tela de bloqueio</title>
+    <link href="https://artifyapp.com/blog/pt-br/tela-fofa-launch/"/>
+    <id>https://artifyapp.com/blog/pt-br/tela-fofa-launch/</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>App gratuito da Artify mostra slime, plástico bolha, um pão de queijo de apertar e outros brinquedos com som e vibração toda vez que a tela do celular é ligada.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://artifyapp.com/assets/blog/tela-fofa/hero.jpg&quot; alt=&quot;Tela Fofa: brinquedos antiestresse na sua tela de bloqueio. Dois celulares mostram o slime e o plástico bolha.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Seul, 2 de dezembro de 2026&lt;/strong&gt; — A Artify lançou na Google Play a &lt;strong&gt;Tela Fofa: Antiestresse&lt;/strong&gt;, um app gratuito para Android que coloca brinquedos antiestresse na tela de bloqueio. Toda vez que a tela do celular é ligada, aparece um brinquedo para apertar, esticar ou estourar por alguns segundos antes de desbloquear o aparelho.&lt;/p&gt;
+
+&lt;h2&gt;Seis brinquedos, cada um com o seu som&lt;/h2&gt;
+&lt;p&gt;O app reúne seis brinquedos, todos com sons e vibrações próprios:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Slime&lt;/strong&gt;: para amassar com um ou mais dedos pela tela toda e estourar as bolhas de ar abrindo e fechando dois dedos.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Estica&lt;/strong&gt;: um pão de queijo para puxar, esticar até onde der e soltar.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Estoura&lt;/strong&gt;: uma folha de plástico bolha. Quando ela acaba, é só pedir uma nova.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quebra&lt;/strong&gt;: uma casquinha de chocolate que racha a cada batida, até quebrar de vez.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tecla&lt;/strong&gt;: teclas para apertar ou percorrer com o dedo, como num teclado mecânico, com seis tipos de switch.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pula&lt;/strong&gt;: um jogo rápido de pular degraus, para tentar bater o próprio recorde a cada vez que a tela é ligada.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Nos brinquedos de apertar, toques rápidos em sequência viram COMBO. Enquanto a pessoa brinca, os botões saem da frente e o brinquedo fica com a tela inteira.&lt;/p&gt;
+
+&lt;h2&gt;Com a cara do Brasil&lt;/h2&gt;
+&lt;p&gt;A Tela Fofa foi feita para o público brasileiro e está toda em português do Brasil. Cada brinquedo tem vários estilos para escolher, com temas como brigadeiro, coxinha, açaí, quindim, paçoca, Carnaval, ipê, maracujá e São João.&lt;/p&gt;
+
+&lt;h2&gt;O bloqueio do celular continua o mesmo&lt;/h2&gt;
+&lt;p&gt;Para entrar no celular, basta deslizar para cima. Quem usa PIN, padrão ou digital continua desbloqueando pelo Android normalmente: o app não pula nem substitui o bloqueio do aparelho. O brinquedo não aparece durante ligações, pode ser pausado por 1, 3, 6, 12 ou 24 horas e pode ficar fora da tela perto do horário do despertador.&lt;/p&gt;
+
+&lt;h2&gt;Gratuito e sem cadastro&lt;/h2&gt;
+&lt;p&gt;O app é gratuito e mostra um banner de anúncio no topo da tela. Não pede conta nem login e não coleta o ID de publicidade do Android. Para corrigir erros, ele envia ao Google Firebase estatísticas de uso e relatórios de falha ligados a um identificador aleatório da instalação; esse envio pode ser desligado, e os dados apagados, em &quot;Privacidade&quot;, no próprio app.&lt;/p&gt;
+
+&lt;h2&gt;Disponibilidade&lt;/h2&gt;
+&lt;p&gt;A Tela Fofa: Antiestresse está disponível na &lt;a href=&quot;https://play.google.com/store/apps/details?id=com.artifyinc.fidget&quot;&gt;Google Play&lt;/a&gt; para celulares com Android 8.0 ou superior no Brasil, em Angola, Moçambique, Cabo Verde, Guiné-Bissau e Macau. No momento, não há versão para iPhone.&lt;/p&gt;</content>
+  </entry>
+</feed>

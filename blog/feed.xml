@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+  <title>Artify Blog</title>
+  <link href="https://artifyapp.com/blog/"/>
+  <link rel="self" href="https://artifyapp.com/blog/feed.xml"/>
+  <id>https://artifyapp.com/blog/</id>
+  <updated>2026-12-02T00:00:00Z</updated>
+  <author><name>Artify Inc.</name></author>
+  <entry>
+    <title>Tela Fofa launches on Android, putting fidget toys on the lock screen</title>
+    <link href="https://artifyapp.com/blog/tela-fofa-launch/"/>
+    <id>https://artifyapp.com/blog/tela-fofa-launch/</id>
+    <published>2026-12-02T00:00:00Z</published>
+    <updated>2026-12-02T00:00:00Z</updated>
+    <summary>Artify&#x27;s free app for Brazil shows a slime, bubble wrap, a squishy pão de queijo and other toys with sound and vibration every time the phone screen turns on.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://artifyapp.com/assets/blog/tela-fofa/hero.jpg&quot; alt=&quot;Tela Fofa: fidget toys on your lock screen. Two phones show the slime and the bubble wrap.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Seoul, December 2, 2026&lt;/strong&gt; — Artify has released &lt;strong&gt;Tela Fofa: Antiestresse&lt;/strong&gt; on Google Play, a free Android app that puts fidget toys on the lock screen. Every time the phone screen turns on, a toy is there to squeeze, stretch or pop for a few seconds before unlocking. The name is Portuguese for &quot;cute screen&quot;, and the app is made for Brazil.&lt;/p&gt;
+
+&lt;h2&gt;Six toys, each with its own sound&lt;/h2&gt;
+&lt;p&gt;The app has six toys, each with its own sounds and vibration:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Slime&lt;/strong&gt;: squish it across the whole screen with one finger or several, and pinch to pop the air bubbles.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Estica&lt;/strong&gt; (&quot;stretch&quot;): a pão de queijo, the Brazilian cheese bread, to pull, stretch as far as it goes and let go.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Estoura&lt;/strong&gt; (&quot;pop&quot;): a sheet of bubble wrap. When it runs out, you ask for a new one.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Quebra&lt;/strong&gt; (&quot;break&quot;): a chocolate shell that cracks with every tap until it breaks apart.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Tecla&lt;/strong&gt; (&quot;key&quot;): keys to press or run a finger across, like a mechanical keyboard, with six kinds of switch.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Pula&lt;/strong&gt; (&quot;jump&quot;): a quick game of jumping up steps, to beat your own record each time the screen turns on.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;On the toys you tap, quick taps in a row build a COMBO. While you play, the buttons move out of the way and the toy takes the whole screen.&lt;/p&gt;
+
+&lt;h2&gt;Made for Brazil&lt;/h2&gt;
+&lt;p&gt;Tela Fofa is entirely in Brazilian Portuguese. Each toy comes in several styles, with themes such as brigadeiro, coxinha, açaí, quindim, paçoca, Carnaval, ipê, passion fruit and São João.&lt;/p&gt;
+
+&lt;h2&gt;The phone&#x27;s own lock stays in place&lt;/h2&gt;
+&lt;p&gt;To get into the phone, you swipe up. People who use a PIN, pattern or fingerprint still unlock through Android as usual: the app does not skip or replace the phone&#x27;s lock. The toy does not appear during calls, can be paused for 1, 3, 6, 12 or 24 hours, and can stay off the screen around alarm times.&lt;/p&gt;
+
+&lt;h2&gt;Free, with no account&lt;/h2&gt;
+&lt;p&gt;The app is free and shows one ad banner at the top of the screen. It asks for no account or login and does not collect the Android advertising ID. To fix bugs, it sends usage statistics and crash reports to Google Firebase, tied to a random installation identifier; this can be turned off, and the data deleted, under &quot;Privacidade&quot; in the app.&lt;/p&gt;
+
+&lt;h2&gt;Availability&lt;/h2&gt;
+&lt;p&gt;Tela Fofa: Antiestresse is available on &lt;a href=&quot;https://play.google.com/store/apps/details?id=com.artifyinc.fidget&quot;&gt;Google Play&lt;/a&gt; for phones running Android 8.0 or later in Brazil, Angola, Mozambique, Cape Verde, Guinea-Bissau and Macao. There is no iPhone version at this time.&lt;/p&gt;</content>
+  </entry>
+</feed>

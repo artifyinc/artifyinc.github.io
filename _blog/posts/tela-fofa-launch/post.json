@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-02",
+  "hero": {"src": "/assets/blog/tela-fofa/hero.jpg", "width": 1024, "height": 500},
+  "kit": "/assets/blog/tela-fofa/tela-fofa-press-kit.zip",
+  "cta_url": "https://play.google.com/store/apps/details?id=com.artifyinc.fidget",
+  "gallery": [
+    {"src": "/assets/blog/tela-fofa/screenshot-1.jpg", "width": 720, "height": 1280},
+    {"src": "/assets/blog/tela-fofa/screenshot-2.jpg", "width": 720, "height": 1280},
+    {"src": "/assets/blog/tela-fofa/screenshot-3.jpg", "width": 720, "height": 1280},
+    {"src": "/assets/blog/tela-fofa/screenshot-4.jpg", "width": 720, "height": 1280},
+    {"src": "/assets/blog/tela-fofa/screenshot-5.jpg", "width": 720, "height": 1280},
+    {"src": "/assets/blog/tela-fofa/screenshot-6.jpg", "width": 720, "height": 1280},
+    {"src": "/assets/blog/tela-fofa/screenshot-7.jpg", "width": 720, "height": 1280},
+    {"src": "/assets/blog/tela-fofa/screenshot-8.jpg", "width": 720, "height": 1280}
+  ]
+}
