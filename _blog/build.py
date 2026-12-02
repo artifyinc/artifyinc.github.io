@@ -7,6 +7,8 @@
 A post is a folder _blog/posts/<slug>/ holding post.json (what every language shares:
 date, images, download link) and one <lang>.html per language. A language file starts
 with an HTML comment holding a JSON object (title, deck, ...) and the article body follows.
+When the images carry text, a language file sets its own "gallery" and "kit" in that
+object, and they replace the ones in post.json for that language.
 
 English lives at /blog/ and /blog/<slug>/, every other language at /blog/<lang>/ and
 /blog/<lang>/<slug>/. The folder name starts with "_" so GitHub Pages does not publish it.
@@ -101,7 +103,8 @@ LANGS = {
 }
 
 LANG_KEYS = ["kicker", "title", "deck", "description", "hero_alt", "cta", "captions", "facts", "about"]
-POST_KEYS = ["date", "hero", "kit", "cta_url", "gallery"]
+POST_KEYS = ["date", "hero", "cta_url"]
+PER_LANG = ["gallery", "kit"]  # from post.json unless the language file sets its own
 
 PRIVACY = [("/ccc_privacy.html", "Cotton Candy Camera"), ("/mcare-privacy.html", "Pill Reminder Max"),
            ("/sungong-timer-privacy.html", "Solid Study"), ("/tela-fofa-privacy.html", "Tela Fofa")]
@@ -189,8 +192,12 @@ def load_posts():
             missing = [key for key in LANG_KEYS if key not in head]
             if missing:
                 fail(f"{source} header is missing {missing}")
-            if len(head["captions"]) != len(post["gallery"]):
-                fail(f"{source} has {len(head['captions'])} captions for {len(post['gallery'])} gallery images")
+            for key in PER_LANG:
+                head.setdefault(key, post.get(key))
+                if head[key] is None:
+                    fail(f"{source}: \"{key}\" is set neither in its header nor in post.json")
+            if len(head["captions"]) != len(head["gallery"]):
+                fail(f"{source} has {len(head['captions'])} captions for {len(head['gallery'])} gallery images")
             head["body"] = match.group(2).strip()
             post["langs"][lang] = head
         unknown = [p.stem for p in folder.glob("*.html") if p.stem not in LANGS]
@@ -288,7 +295,7 @@ def article_page(post, lang):
     gallery = "".join(
         f'<figure><a href="{img["src"]}"><img src="{img["src"]}" alt="{esc(caption)}" width="{img["width"]}" '
         f'height="{img["height"]}" loading="lazy"></a><figcaption>{esc(caption)}</figcaption></figure>'
-        for img, caption in zip(post["gallery"], a["captions"]))
+        for img, caption in zip(a["gallery"], a["captions"]))
 
     # What the copy buttons put on the clipboard: the whole article as one piece, links absolute.
     facts_text = "\n".join(f"{label}: {plain(value)}" for label, value in a["facts"])
@@ -355,7 +362,7 @@ def article_page(post, lang):
       <div class="actions">
         <button type="button" data-copy="text" data-done="{esc(t['copied'])}">{esc(t['copy_text'])}</button>
         <button type="button" data-copy="html" data-done="{esc(t['copied'])}">{esc(t['copy_rich'])}</button>
-        <a class="button" href="{post['kit']}" download>{esc(t['kit'])}</a>
+        <a class="button" href="{a['kit']}" download>{esc(t['kit'])}</a>
       </div>
       <p>{esc(t['press_contact'])}: <a href="mailto:{CONTACT}">{CONTACT}</a></p>
       <script type="application/json" id="press-copy">{copy_json}</script>
