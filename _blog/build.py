@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Builds the blog pages of artifyapp.com from the sources in _blog/posts/.
 
-    python3 _blog/build.py           write the pages
+    python3 _blog/build.py           write the pages, the latest-posts list in index.html and sitemap.xml
     python3 _blog/build.py --check   fail if the committed pages differ from the sources
     python3 _blog/build.py --drafts --out DIR   write the pages, drafts included, into DIR to look at them
 
@@ -477,6 +477,19 @@ def home_page(posts):
     return before + HOME_START + "\n" + "\n".join(items) + "\n        " + HOME_END + after
 
 
+def sitemap(posts, index_langs):
+    """Every page of the site, for search engines: the home page, the blog and the privacy policies."""
+    urls = [("/", None)] + [(blog_url(lang), None) for lang in index_langs]
+    for post in posts:
+        urls += [(blog_url(lang, post["slug"]), post.get("updated", post["date"])) for lang in post["langs"]]
+    urls += [(href, None) for href, _ in PRIVACY]
+    entries = "".join(
+        f"  <url><loc>{SITE}{path}</loc>" + (f"<lastmod>{date}</lastmod>" if date else "") + "</url>\n"
+        for path, date in urls)
+    return ('<?xml version="1.0" encoding="utf-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + entries + "</urlset>\n")
+
+
 def check_links(pages):
     """Every local file a generated page points at must exist, on disk or among the generated pages."""
     for path, content in pages.items():
@@ -502,6 +515,7 @@ def build(drafts=False):
         for post in mine:
             pages[base + post["slug"] + "/index.html"] = article_page(post, lang)
     pages["index.html"] = home_page(posts)
+    pages["sitemap.xml"] = sitemap(posts, index_langs)
     check_links(pages)
     return pages
 
