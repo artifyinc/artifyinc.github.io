@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <title>Blog de Artify</title>
+  <link href="https://artifyapp.com/blog/es/"/>
+  <link rel="self" href="https://artifyapp.com/blog/es/feed.xml"/>
+  <id>https://artifyapp.com/blog/es/</id>
+  <updated>2026-12-03T00:00:00Z</updated>
+  <author><name>Artify Inc.</name></author>
+  <entry>
+    <title>Puro Estudio llega a Android y iPhone: un temporizador de estudio de escritorio, recreado en 3D</title>
+    <link href="https://artifyapp.com/blog/es/study-timer-launch/"/>
+    <id>https://artifyapp.com/blog/es/study-timer-launch/</id>
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>La app gratuita de Artify convierte el temporizador físico de escritorio en un cronómetro y una cuenta regresiva de una sola pantalla, que suman el tiempo de estudio del día. Sin anuncios y sin registro.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://artifyapp.com/assets/blog/study-timer/es/hero.jpg&quot; alt=&quot;Tres pantallas de Puro Estudio: el temporizador de estudio en 3D, el temporizador en la pantalla de bloqueo y las horas de estudio de hoy.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Seúl, 3 de diciembre de 2026&lt;/strong&gt; — Artify lanzó &lt;strong&gt;Puro Estudio&lt;/strong&gt; en Google Play y App Store. Es una copia en 3D de un temporizador de estudio real, de los que se dejan en el escritorio junto a los libros. En la pantalla solo hay un temporizador, la fecha de hoy y el tiempo de estudio de hoy.&lt;/p&gt;
+
+&lt;h2&gt;Una pantalla que se presiona como el temporizador de verdad&lt;/h2&gt;
+&lt;p&gt;El temporizador está dibujado como un cuerpo de plástico en 3D, con luz, brillo y sombras suaves. Los botones se hunden bajo el dedo con un clic y, al presionar el cuerpo, el temporizador se inclina un poco hacia ese lado. El tiempo se muestra en una pantalla LCD de 7 segmentos, hasta 99:59:59.&lt;/p&gt;
+
+&lt;h2&gt;Cronómetro y cuenta regresiva&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;En 00:00:00, el botón grande inicia el cronómetro, que cuenta hacia arriba.&lt;/li&gt;
+&lt;li&gt;Con HOUR, MIN y SEC se ajusta el tiempo; al presionar el botón grande empieza la cuenta regresiva.&lt;/li&gt;
+&lt;li&gt;Al presionar MIN y SEC al mismo tiempo, vuelve a 00:00:00.&lt;/li&gt;
+&lt;li&gt;Cuando se termina el tiempo, el temporizador pita, vibra, enciende la luz de su botón y hace parpadear los números. Cualquier botón lo detiene, y el tiempo ajustado vuelve a aparecer, listo para la siguiente ronda.&lt;/li&gt;
+&lt;li&gt;La tecla H/M cambia el cronómetro entre horas, minutos y segundos y minutos, segundos y centésimas.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;El tiempo de estudio de hoy&lt;/h2&gt;
+&lt;p&gt;Cada minuto que corre el temporizador se suma al tiempo de estudio del día, que aparece justo debajo del temporizador. Si una sesión pasa de la medianoche, cada parte cuenta para su propio día. Junto al total aparecen la fecha y el día de la semana, de modo que una captura de pantalla compartida como constancia de estudio muestra cuándo se estudió.&lt;/p&gt;
+
+&lt;h2&gt;Sigue corriendo, también en la pantalla de bloqueo&lt;/h2&gt;
+&lt;p&gt;Aunque se cierre la app o se apague la pantalla, el temporizador sigue corriendo; cuando termina una cuenta regresiva, el aviso llega justo en ese segundo. En iPhone, el temporizador en marcha aparece en la pantalla de bloqueo y en la Dynamic Island, desde donde se puede iniciar o detener. En Android, una notificación muestra el tiempo transcurrido o restante, con un botón para pausar o continuar sin abrir la app.&lt;/p&gt;
+
+&lt;h2&gt;Simple y silencioso&lt;/h2&gt;
+&lt;p&gt;Hay una sola pantalla y nada que aprender. No tiene anuncios, ni cuenta, ni registro. Un toque silencia todos los sonidos, y el temporizador igual vibra cuando se termina el tiempo. Para corregir errores, la app puede enviar a Google Firebase estadísticas de uso e informes de fallas vinculados a un ID aleatorio de la instalación; el botón del escudo en la app permite desactivarlo o solicitar la eliminación.&lt;/p&gt;
+
+&lt;h2&gt;Disponibilidad&lt;/h2&gt;
+&lt;p&gt;Puro Estudio se descarga gratis en &lt;a href=&quot;https://play.google.com/store/apps/details?id=com.artifyapp.sungong&quot;&gt;Google Play&lt;/a&gt; (Android 8.0 o posterior) y en &lt;a href=&quot;https://apps.apple.com/app/id6841087986&quot;&gt;App Store&lt;/a&gt; (iPhone, iOS 17 o posterior). La app está disponible en 24 idiomas y su nombre en la tienda cambia según el idioma: Solid Study en inglés, 순공타이머 en coreano, 鬼勉タイマー en japonés y Puro Estudo en portugués.&lt;/p&gt;</content>
+  </entry>
+</feed>

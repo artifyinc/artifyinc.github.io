@@ -4,8 +4,41 @@
   <link href="https://artifyapp.com/blog/ko/"/>
   <link rel="self" href="https://artifyapp.com/blog/ko/feed.xml"/>
   <id>https://artifyapp.com/blog/ko/</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>Artify Inc.</name></author>
+  <entry>
+    <title>아티파이, 책상 위 공부 타이머를 3D로 옮긴 &#x27;순공타이머&#x27; 출시</title>
+    <link href="https://artifyapp.com/blog/ko/study-timer-launch/"/>
+    <id>https://artifyapp.com/blog/ko/study-timer-launch/</id>
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>큰 버튼 하나로 시작하고 멈추는 스톱워치 · 카운트다운에 오늘 순공시간을 더한 무료 앱입니다. Android와 iPhone에서 쓸 수 있고, 광고와 회원가입이 없습니다.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://artifyapp.com/assets/blog/study-timer/ko/hero.jpg&quot; alt=&quot;순공타이머 화면 세 장: 3D 공부 타이머, 잠금화면에 보이는 타이머, 오늘 순공시간.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;서울, 2026년 12월 3일&lt;/strong&gt; — 아티파이가 공부 타이머 앱 &lt;strong&gt;순공타이머&lt;/strong&gt;를 Google Play와 App Store에 출시했습니다. 책상 위에 두고 쓰는 실물 공부 타이머를 3D로 그대로 옮긴 앱입니다. 화면에는 타이머 하나와 오늘 날짜, 오늘 순공시간만 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;실물 타이머처럼 눌리는 화면&lt;/h2&gt;
+&lt;p&gt;타이머는 조명과 광택, 그림자를 살린 3D 플라스틱 몸체로 그려집니다. 버튼을 누르면 쑥 들어가며 딸깍 소리가 나고, 몸체를 누르면 누른 쪽으로 살짝 기울어집니다. 시간은 7세그먼트 LCD 숫자로 최대 99:59:59까지 표시됩니다.&lt;/p&gt;
+
+&lt;h2&gt;스톱워치와 카운트다운&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;00:00:00에서 큰 버튼을 누르면 스톱워치로 올라갑니다.&lt;/li&gt;
+&lt;li&gt;HOUR · MIN · SEC 버튼으로 시간을 맞추고 큰 버튼을 누르면 카운트다운이 시작됩니다.&lt;/li&gt;
+&lt;li&gt;MIN과 SEC를 함께 누르면 00:00:00으로 돌아갑니다.&lt;/li&gt;
+&lt;li&gt;시간이 다 되면 삐삐 소리와 진동, 버튼 램프, 숫자 깜빡임으로 알립니다. 아무 버튼이나 누르면 멈추고, 맞춰 둔 시간이 다시 표시됩니다.&lt;/li&gt;
+&lt;li&gt;H/M 키로 스톱워치 표시를 시 · 분 · 초와 분 · 초 · 1/100초 사이에서 바꿀 수 있습니다.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;오늘 순공시간&lt;/h2&gt;
+&lt;p&gt;타이머가 돈 시간만큼 그날의 순공시간(순수 공부 시간)이 쌓여 타이머 아래에 표시됩니다. 자정을 넘겨 공부하면 날짜마다 나눠서 쌓입니다. 순공시간 앞에는 오늘 날짜와 요일이 함께 나와, 화면을 찍어 공부 인증으로 올릴 때 언제 한 공부인지 남습니다.&lt;/p&gt;
+
+&lt;h2&gt;앱을 닫아도, 잠금화면에서도&lt;/h2&gt;
+&lt;p&gt;앱을 닫거나 화면을 꺼도 타이머는 계속 가고, 카운트다운이 끝나면 그 초에 맞춰 알림이 옵니다. iPhone에서는 타이머가 도는 동안 잠금화면과 다이내믹 아일랜드에 시간이 보이고, 거기서 바로 시작하거나 멈출 수 있습니다. Android에서는 알림에 지난 시간이나 남은 시간이 흐르고, 알림의 버튼으로 앱을 열지 않고 멈추거나 이어 갈 수 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;단순하고 조용하게&lt;/h2&gt;
+&lt;p&gt;화면은 하나이고 따로 배울 것이 없습니다. 광고가 없고 계정이나 회원가입도 없습니다. 한 번 눌러 모든 소리를 끌 수 있고, 소리를 꺼 둬도 시간이 다 되면 진동으로 알려 줍니다. 오류를 고치기 위한 사용 통계와 비정상 종료 보고는 설치마다 정해지는 임의 식별자와 함께 Google Firebase로 보낼 수 있으며, 앱 안의 방패 버튼에서 끄거나 삭제를 요청할 수 있습니다.&lt;/p&gt;
+
+&lt;h2&gt;내려받기&lt;/h2&gt;
+&lt;p&gt;순공타이머는 &lt;a href=&quot;https://play.google.com/store/apps/details?id=com.artifyapp.sungong&quot;&gt;Google Play&lt;/a&gt;(Android 8.0 이상)와 &lt;a href=&quot;https://apps.apple.com/app/id6841087986&quot;&gt;App Store&lt;/a&gt;(iPhone, iOS 17 이상)에서 무료로 받을 수 있습니다. 앱은 24개 언어를 지원하고, 스토어에 표시되는 이름은 언어마다 다릅니다. 영어로는 Solid Study, 일본어로는 鬼勉タイマー, 스페인어로는 Puro Estudio, 포르투갈어로는 Puro Estudo입니다.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>아티파이, 브라질용 잠금화면 피젯 장난감 앱 &#x27;Tela Fofa&#x27; 출시</title>
     <link href="https://artifyapp.com/blog/ko/tela-fofa-launch/"/>

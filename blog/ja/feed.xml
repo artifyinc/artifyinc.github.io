@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ja">
+  <title>Artify ブログ</title>
+  <link href="https://artifyapp.com/blog/ja/"/>
+  <link rel="self" href="https://artifyapp.com/blog/ja/feed.xml"/>
+  <id>https://artifyapp.com/blog/ja/</id>
+  <updated>2026-12-03T00:00:00Z</updated>
+  <author><name>Artify Inc.</name></author>
+  <entry>
+    <title>机の上の勉強タイマーを3Dで再現した「鬼勉タイマー」、AndroidとiPhoneでリリース</title>
+    <link href="https://artifyapp.com/blog/ja/study-timer-launch/"/>
+    <id>https://artifyapp.com/blog/ja/study-timer-launch/</id>
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>大きなボタンひとつでスタート・ストップするストップウォッチとカウントダウンに、今日の勉強時間の記録を加えた無料アプリです。広告も会員登録もありません。</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://artifyapp.com/assets/blog/study-timer/ja/hero.jpg&quot; alt=&quot;鬼勉タイマーの画面3枚：3Dの勉強タイマー、ロック画面に表示されたタイマー、今日の勉強時間。&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;ソウル、2026年12月3日&lt;/strong&gt; — Artifyは勉強タイマーアプリ&lt;strong&gt;「鬼勉タイマー」&lt;/strong&gt;をGoogle PlayとApp Storeでリリースしました。机の上に置いて使う実物の勉強タイマーを、3Dでそのまま再現したアプリです。画面にあるのはタイマーひとつと、今日の日付、今日の勉強時間だけです。&lt;/p&gt;
+
+&lt;h2&gt;実物のように押せる画面&lt;/h2&gt;
+&lt;p&gt;タイマーは、照明やつや、やわらかな影まで再現した3Dのプラスチックボディで描かれます。ボタンを押すと沈み込んでカチッと音が鳴り、本体を押すと押した側に少し傾きます。時間は7セグメントのLCD数字で、最大99:59:59まで表示されます。&lt;/p&gt;
+
+&lt;h2&gt;ストップウォッチとカウントダウン&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;00:00:00の状態で大きなボタンを押すと、ストップウォッチとしてカウントアップします。&lt;/li&gt;
+&lt;li&gt;HOUR・MIN・SECで時間をセットして大きなボタンを押すと、カウントダウンが始まります。&lt;/li&gt;
+&lt;li&gt;MINとSECを同時に押すと00:00:00に戻ります。&lt;/li&gt;
+&lt;li&gt;時間になると、アラーム音とバイブ、ボタンのランプ、数字の点滅でお知らせします。どのボタンを押しても止まり、セットした時間がもう一度表示されます。&lt;/li&gt;
+&lt;li&gt;H/Mキーで、ストップウォッチの表示を「時・分・秒」と「分・秒・1/100秒」に切り替えられます。&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;今日の勉強時間&lt;/h2&gt;
+&lt;p&gt;タイマーを動かした時間が、その日の勉強時間としてたまり、タイマーのすぐ下に表示されます。日付をまたいで勉強した場合は、それぞれの日に分けて記録されます。勉強時間の前には今日の日付と曜日が表示されるので、画面を撮って勉強の記録として共有するとき、いつの勉強かが残ります。&lt;/p&gt;
+
+&lt;h2&gt;アプリを閉じても、ロック画面でも&lt;/h2&gt;
+&lt;p&gt;アプリを閉じても画面を消してもタイマーは動き続け、カウントダウンが終わるとその秒に通知が届きます。iPhoneでは、タイマーが動いている間、ロック画面とDynamic Islandに時間が表示され、そこからスタート・ストップできます。Androidでは、通知に経過時間または残り時間が表示され、通知のボタンでアプリを開かずに止めたり再開したりできます。&lt;/p&gt;
+
+&lt;h2&gt;シンプルに、静かに&lt;/h2&gt;
+&lt;p&gt;画面はひとつだけで、覚えることはありません。広告はなく、アカウントや会員登録も不要です。ワンタップですべての音を消すことができ、音を消していても時間になるとバイブでお知らせします。不具合の修正のため、インストールごとのランダムなIDに紐づく利用統計とクラッシュレポートをGoogle Firebaseに送信することがあり、アプリ内の盾のボタンからオフにしたり、削除を依頼したりできます。&lt;/p&gt;
+
+&lt;h2&gt;ダウンロード&lt;/h2&gt;
+&lt;p&gt;鬼勉タイマーは&lt;a href=&quot;https://play.google.com/store/apps/details?id=com.artifyapp.sungong&quot;&gt;Google Play&lt;/a&gt;（Android 8.0以上）と&lt;a href=&quot;https://apps.apple.com/app/id6841087986&quot;&gt;App Store&lt;/a&gt;（iPhone、iOS 17以上）で無料でダウンロードできます。アプリは24言語に対応しており、ストアでの名称は言語によって異なります。英語ではSolid Study、韓国語では순공타이머、スペイン語ではPuro Estudio、ポルトガル語ではPuro Estudoです。&lt;/p&gt;</content>
+  </entry>
+</feed>

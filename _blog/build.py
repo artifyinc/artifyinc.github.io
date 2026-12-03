@@ -30,6 +30,16 @@ CONTACT = "contact@artifyapp.com"
 HOME_START, HOME_END = "<!-- blog:start -->", "<!-- blog:end -->"
 HOME_LATEST = 3
 
+# Google Analytics (property "artifyapp.com"). index.html carries the same tag by hand.
+ANALYTICS_ID = "G-2F2W55950Q"
+ANALYTICS = f"""<script async src="https://www.googletagmanager.com/gtag/js?id={ANALYTICS_ID}"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){{dataLayer.push(arguments);}}
+gtag('js', new Date());
+gtag('config', '{ANALYTICS_ID}');
+</script>"""
+
 # Order here is the order of the language links.
 LANGS = {
     "en": {
@@ -232,6 +242,7 @@ def page_shell(lang, title, description, canonical, head_extra, main):
 {head_extra}
 <link rel="alternate" type="application/atom+xml" title="{esc(t['blog_title'])}" href="{blog_url(lang)}feed.xml">
 <link rel="stylesheet" href="/assets/blog.css">
+{ANALYTICS}
 </head>
 <body>
 <div class="wrap">

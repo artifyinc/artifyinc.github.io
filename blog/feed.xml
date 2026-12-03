@@ -4,8 +4,41 @@
   <link href="https://artifyapp.com/blog/"/>
   <link rel="self" href="https://artifyapp.com/blog/feed.xml"/>
   <id>https://artifyapp.com/blog/</id>
-  <updated>2026-12-02T00:00:00Z</updated>
+  <updated>2026-12-03T00:00:00Z</updated>
   <author><name>Artify Inc.</name></author>
+  <entry>
+    <title>Solid Study launches on Android and iPhone: a desk study timer, rebuilt in 3D</title>
+    <link href="https://artifyapp.com/blog/study-timer-launch/"/>
+    <id>https://artifyapp.com/blog/study-timer-launch/</id>
+    <published>2026-12-03T00:00:00Z</published>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <summary>Artify&#x27;s free app turns the physical study timer students keep on their desks into a one-screen stopwatch and countdown that adds up today&#x27;s study time. No ads, no sign-up.</summary>
+    <content type="html">&lt;p&gt;&lt;img src=&quot;https://artifyapp.com/assets/blog/study-timer/en/hero.jpg&quot; alt=&quot;Three Solid Study screens: the 3D study timer, the timer on the Lock Screen, and today&amp;#x27;s study hours.&quot;&gt;&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Seoul, December 3, 2026&lt;/strong&gt; — Artify has released &lt;strong&gt;Solid Study&lt;/strong&gt; on Google Play and the App Store. It is a 3D copy of a real desk study timer, the kind students keep next to their books. The screen shows one timer, today&#x27;s date and the time studied today, and nothing else.&lt;/p&gt;
+
+&lt;h2&gt;A screen you press like the real thing&lt;/h2&gt;
+&lt;p&gt;The timer is drawn as a 3D plastic body with lighting, gloss and soft shadows. Buttons sink under your finger with a click, and pressing the body tilts the timer slightly toward that side. Time is shown on a seven-segment LCD, up to 99:59:59.&lt;/p&gt;
+
+&lt;h2&gt;Stopwatch and countdown&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;Press the big button at 00:00:00 and it counts up as a stopwatch.&lt;/li&gt;
+&lt;li&gt;Set a time with HOUR, MIN and SEC, press the big button, and the countdown starts.&lt;/li&gt;
+&lt;li&gt;Press MIN and SEC together to go back to 00:00:00.&lt;/li&gt;
+&lt;li&gt;When time is up, the timer beeps, vibrates, lights its button and flashes the digits. Any button stops it, and the time you set comes back, ready for the next round.&lt;/li&gt;
+&lt;li&gt;The H/M key switches the stopwatch between hours, minutes and seconds and minutes, seconds and hundredths.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h2&gt;Today&#x27;s study time&lt;/h2&gt;
+&lt;p&gt;Every minute the timer runs adds to the day&#x27;s study time, shown right under the timer. A session that runs past midnight counts toward each day separately. Today&#x27;s date and weekday sit next to the total, so a screenshot shared as proof of study shows when the studying was done.&lt;/p&gt;
+
+&lt;h2&gt;It keeps running, and shows on the Lock Screen&lt;/h2&gt;
+&lt;p&gt;Close the app or turn off the screen and the timer keeps running; when a countdown ends, the alert arrives on that second. On iPhone, the running timer appears on the Lock Screen and in the Dynamic Island, where you can start or stop it. On Android, a notification shows the elapsed or remaining time, with a button to pause or resume without opening the app.&lt;/p&gt;
+
+&lt;h2&gt;Simple and quiet&lt;/h2&gt;
+&lt;p&gt;There is one screen and nothing to learn. There are no ads, no account and no sign-up. One tap mutes every sound, and the timer still vibrates when time is up. To fix bugs, the app can send usage statistics and crash reports to Google Firebase, tied to a random ID for the installation; the shield button in the app turns this off or requests deletion.&lt;/p&gt;
+
+&lt;h2&gt;Availability&lt;/h2&gt;
+&lt;p&gt;Solid Study is free on &lt;a href=&quot;https://play.google.com/store/apps/details?id=com.artifyapp.sungong&quot;&gt;Google Play&lt;/a&gt; (Android 8.0 or later) and the &lt;a href=&quot;https://apps.apple.com/app/id6841087986&quot;&gt;App Store&lt;/a&gt; (iPhone, iOS 17 or later). The app supports 24 languages, and its store name changes with the language: 순공타이머 in Korean, 鬼勉タイマー in Japanese, Puro Estudio in Spanish and Puro Estudo in Portuguese.&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Tela Fofa launches on Android, putting fidget toys on the lock screen</title>
     <link href="https://artifyapp.com/blog/tela-fofa-launch/"/>
