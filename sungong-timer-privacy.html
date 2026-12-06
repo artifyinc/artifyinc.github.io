@@ -22,11 +22,11 @@ td{hyphens:auto;-webkit-hyphens:auto}
 
 <article id="en" lang="en">
 <h1>Privacy Policy — Solid Study (순공타이머)</h1>
-<p>Last updated: December 5, 2026</p>
+<p>Last updated: December 7, 2026</p>
 <p>Solid Study (순공타이머, "the app"; named Pure Study up to version 1.0.1) is a study timer for Android and iPhone by Artify Inc.: one desk timer that counts down or up and keeps your study time for each day. It is the same app on Google Play and on the App Store and uses data the same way on both; where Android and iPhone differ, this policy says so. This policy explains what data the app uses.</p>
 
 <h2 id="en-summary">Summary</h2>
-<p>The timer works entirely on your phone, with no sign-up or login. Your timer and your daily study time stay on your phone (and in your own phone backup, if it is on: Android backup, or iCloud or computer backup on iPhone). To fix crashes and see how the timer is used, the app sends usage statistics and crash reports to Google Firebase, tied to a random ID for this installation, never to your name, e-mail, phone number or precise location. The app does not use the advertising ID (the Android advertising ID, or the IDFA on iPhone), never asks to track you, and shows no ads. The optional Solid Study Plus subscription is bought and paid through the App Store or Google Play; the app never sees your card or store account details (see <a href="#en-subscription">Subscription</a>). In the EU, the EEA, the UK and Switzerland the app asks first and sends nothing until you say yes. Anywhere, you can turn sending off and ask for your usage data to be deleted inside the app.</p>
+<p>The timer works entirely on your phone, with no sign-up or login. Your timer and your daily study time stay on your phone (and in your own phone backup, if it is on: Android backup, or iCloud or computer backup on iPhone). To fix crashes and see how the timer is used, the app sends usage statistics and crash reports to Google Firebase, tied to a random ID for this installation, never to your name, e-mail, phone number or precise location. The app shows no ads. On Android, outside the EU, the EEA, the UK and Switzerland, it also uses the Android advertising ID to measure whether our own Google ads led to an install or a free trial, never to personalize ads, and you can turn that off (see <a href="#en-ads">Ad measurement</a>). On iPhone, the app does not use the advertising ID (IDFA) and never asks to track you. The optional Solid Study Plus subscription is bought and paid through the App Store or Google Play; the app never sees your card or store account details (see <a href="#en-subscription">Subscription</a>). In the EU, the EEA, the UK and Switzerland the app asks first and sends nothing until you say yes. Anywhere, you can turn sending off and ask for your usage data to be deleted inside the app.</p>
 
 <h2 id="en-on-device">Data that stays on your phone</h2>
 <p>To work, the app keeps on the phone:</p>
@@ -46,7 +46,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <p id="en-backup-ios"><strong>iPhone:</strong> your <strong>study time for each day</strong>, the <strong>mute switch</strong>, your <strong>skin</strong> and whether you have seen the introduction are included in iCloud Backup and in backups of the iPhone to a computer (Finder or iTunes), so they come back when you restore your iPhone or set up a new one from such a backup. The app leaves the running timer and your choice about usage statistics out of these backups. They are made by iOS and kept in your own iCloud account or on your own computer; we cannot see or access them. You can turn iCloud Backup off or delete a backup in iPhone settings (your name › iCloud › iCloud Backup); Apple keeps and deletes iCloud backups under its own terms.</p>
 
 <h2 id="en-firebase">Data sent to Google Firebase</h2>
-<p>The app uses two Google Firebase services: <strong>Analytics</strong> (usage statistics) and <strong>Crashlytics</strong> (crash reports), on Android and on iPhone alike, and sends the same events with the same details on both. Besides Firebase, the app goes online only to the App Store or Google Play for the Plus subscription (see <a href="#en-subscription">Subscription</a>).</p>
+<p>The app uses two Google Firebase services: <strong>Analytics</strong> (usage statistics) and <strong>Crashlytics</strong> (crash reports), on Android and on iPhone alike, and sends the same events with the same details on both (on Android, outside the EU, the EEA, the UK and Switzerland, also the advertising ID: see <a href="#en-ads">Ad measurement</a>). Besides Firebase, the app goes online only to the App Store or Google Play for the Plus subscription (see <a href="#en-subscription">Subscription</a>).</p>
 <div class="table"><table><thead><tr><th>Data</th><th>What exactly</th><th>Why</th></tr></thead><tbody>
 <tr><td>Timer use</td><td><code>timer_start</code> when the big button starts the timer: stopwatch or countdown, whether a paused run goes on, and for a countdown the time set in whole minutes. <code>countdown_done</code> when a countdown reaches zero, with the time set in minutes.</td><td>see whether the timer is used as a countdown or a stopwatch and whether countdowns are finished</td></tr>
 <tr><td>Daily study time range</td><td><code>study_day</code>, at the first open after a day with study time: only a range such as <code>1-2h</code> (one of 0–30 min, 30 min–1 h, 1–2 h, 2–3 h, 3–4 h, 4–6 h, 6–8 h, 8 h+) and how many days ago that day was, for at most the last 7 days. Never the exact time, and never today.</td><td>see how much people study with the app</td></tr>
@@ -57,11 +57,22 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <tr><td>Crashes</td><td>the technical record of a crash (stack trace), the app's state at that moment and the last usage events before it</td><td>find and fix crashes</td></tr>
 <tr><td>Approximate location</td><td>country and city estimated by Google from the device's IP address (Google Analytics does not store the IP address)</td><td>see in which countries the app is used</td></tr>
 <tr><td>App identifiers</td><td>random IDs Firebase creates for this installation (Firebase installation ID, Analytics app instance ID, Crashlytics installation ID)</td><td>count users and crashes without knowing who they are</td></tr>
+<tr><td>Advertising ID (Android only)</td><td>the Android advertising ID, with the events above, only outside the EU, the EEA, the UK and Switzerland and only while "Measure our ads" is on (see <a href="#en-ads">Ad measurement</a>)</td><td>see whether our Google ads led to an install or a free trial; never to personalize ads</td></tr>
 </tbody></table></div>
-<p>The app never sends your name, e-mail address, phone number, contacts, photos, files or precise location (it has no location permission), and never your exact study time. It does not collect the advertising ID. On Android, the advertising ID permissions are removed from the app. On iPhone, Firebase Analytics is included without its advertising-ID support, so the app never reads the IDFA (Identifier for Advertisers) and never shows the "Allow … to track your activity" (App Tracking Transparency) prompt; Analytics' collection of the IDFV (Identifier for Vendor) is also turned off. On both, the consent settings for advertising storage, ad user data and ad personalization are always "denied", and the automatic screen-view report is turned off.</p>
-<p>The data is sent encrypted (HTTPS) to Google, which processes it on our behalf as a service provider (processor). We do not sell data and do not share it with anyone for advertising. How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>. Firebase privacy and security: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
+<p>The app never sends your name, e-mail address, phone number, contacts, photos, files or precise location (it has no location permission), and never your exact study time. On iPhone, Firebase Analytics is included without its advertising-ID support, so the app never reads the IDFA (Identifier for Advertisers) and never shows the "Allow … to track your activity" (App Tracking Transparency) prompt; Analytics' collection of the IDFV (Identifier for Vendor) is also turned off. On Android, the advertising ID is used only for ad measurement (see <a href="#en-ads">Ad measurement</a>), and the Privacy Sandbox ad attribution permissions are removed from the app. On both, the consent setting for ad personalization is always "denied", and the automatic screen-view report is turned off; the settings for advertising storage and ad user data are "denied" on iPhone, and on Android everywhere except while ad measurement is on.</p>
+<p>The data is sent encrypted (HTTPS) to Google, which processes it on our behalf as a service provider (processor). We do not sell data. On Android, while ad measurement is on, Google Analytics passes the advertising ID and the events above (in particular the start of a free trial) to our Google Ads account, so that Google Ads can tell us which of our ads led to installs and free trials; we do not give data to anyone else for advertising, and it is never used to personalize ads. How Google uses data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a>. Firebase privacy and security: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
 <p id="en-transfers"><strong>Who processes it and where:</strong> we entrust the processing of the data above to Google LLC (Firebase). It is sent over the network from time to time while you use the app, and may be processed on Google's servers in the United States and other countries, for the periods below. You can refuse it with the switch below. For data from the EEA, the UK and Switzerland, Google's data processing terms for Firebase include the safeguards required for such transfers (such as the EU Standard Contractual Clauses).</p>
-<p id="en-basis"><strong>Why we may process it:</strong> in the EU, the EEA, the UK and Switzerland, only with your consent (see below). Elsewhere, sending is on by default because it is limited to pseudonymous technical data needed to keep the app working and improve it (in Korea, Article 15(1)(6) of the Personal Information Protection Act; elsewhere, our legitimate interest where the law provides for it), and you can turn it off at any time.</p>
+<p id="en-basis"><strong>Why we may process it:</strong> in the EU, the EEA, the UK and Switzerland, only with your consent (see below). Elsewhere, sending is on by default because it is limited to pseudonymous technical data needed to keep the app working and improve it (in Korea, Article 15(1)(6) of the Personal Information Protection Act; elsewhere, our legitimate interest where the law provides for it), and you can turn it off at any time. On Android, ad measurement (see <a href="#en-ads">Ad measurement</a>) is also on by default there, to measure our own advertising, and can be turned off on its own at any time.</p>
+
+<h2 id="en-ads">Ad measurement (Android)</h2>
+<p>We advertise the app with Google Ads. To know whether an ad led to an install or a free trial, the Android app lets Google Analytics use the phone's <strong>advertising ID</strong> with the events above, and those results reach our Google Ads account as conversions. In Google's Consent Mode this means "advertising storage" and "ad user data" are allowed; "ad personalization" is always denied, so the data is never used to show you personalized ads or to build advertising audiences, and the app itself shows no ads.</p>
+<ul>
+<li><strong>Only outside the EU, the EEA, the UK and Switzerland.</strong> There the app never measures ads, even if you said yes to usage statistics, and does not show the switch below.</li>
+<li><strong>Only while usage statistics are on</strong> and the <strong>Measure our ads</strong> switch in the app's Privacy window (shield button) is on. It is on until you turn it off; turned off, the advertising ID is no longer used from that moment, and usage statistics stay as you set them.</li>
+<li>You can also reset or delete the advertising ID in Android settings (Settings › Google › All services › Ads, or Settings › Privacy › Ads, depending on the phone).</li>
+<li>Not on iPhone: the iPhone app does not use the advertising ID.</li>
+</ul>
+<p>Google Ads handles this data under Google's policies (<a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>). It is kept with the usage statistics as described below.</p>
 
 <h2 id="en-subscription">Subscription (Solid Study Plus)</h2>
 <p>Plus is an optional auto-renewable subscription that opens the timer's skins; its terms are in our <a href="https://artifyapp.com/sungong-timer-terms.html">Terms of Use</a>. The app has no accounts and no server of its own for it.</p>
@@ -73,6 +84,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <ul>
 <li>Usage statistics: the events tied to an installation are kept for up to 14 months, then deleted automatically. Totals in reports that no longer point to any installation (such as "how many countdowns were finished last month") may be kept longer.</li>
 <li>Crash reports: up to 90 days, then deleted automatically.</li>
+<li>Ad measurement (Android): the advertising ID is kept with the usage statistics above, for up to 14 months; Google Ads keeps the conversion counts it reports to us as part of our advertising account's reports.</li>
 <li>Data on your phone and in your phone backup (Android backup, iCloud or computer backup): until you delete it (see above).</li>
 </ul>
 
@@ -80,7 +92,8 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <p>Tap the <strong>shield button</strong> at the top right of the screen, next to the mute switch, to open <strong>Privacy</strong>:</p>
 <ul>
 <li><strong>Send usage statistics and crash reports</strong> (switch): turned off, the app stops sending usage statistics and crash reports, from that moment and every time it opens afterwards, and crash reports kept on the phone and not yet sent are deleted. When the app opens while it is off, it makes no connection to Google at all, on Android and on iPhone (on iPhone, Firebase is not even started). The one exception: when you ask for your data to be deleted below and something was sent before, the app contacts Firebase to delete the old ID (on iPhone it starts Firebase for that, and it stays started until the app is closed). The timer works exactly the same either way. You can turn it back on at any time. Deleting your data (below) does not turn sending off; use this switch for that.</li>
-<li id="en-delete"><strong>Request deletion of my usage data</strong>: deletes from the phone the usage statistics and crash reports not yet sent and replaces the installation's IDs with new ones, so what was already sent is no longer linked to this phone. Your study time history is not touched.
+<li><strong>Measure our ads</strong> (switch, Android only, outside the EU, the EEA, the UK and Switzerland): turned off, the app no longer lets the advertising ID be used to measure our ads (see <a href="#en-ads">Ad measurement</a>). It is dimmed while usage statistics are off, since nothing is sent then.</li>
+<li id="en-delete"><strong>Request deletion of my usage data</strong>: deletes from the phone the usage statistics and crash reports not yet sent and replaces the installation's IDs with new ones, so what was already sent is no longer linked to this phone through them. The Android advertising ID is the phone's, not the app's, so the app cannot replace it: if ad measurement was on, reset or delete it in Android settings as well (see <a href="#en-ads">Ad measurement</a>). Your study time history is not touched.
 <ul>
 <li><strong>Delete and request by e-mail</strong>: the app first opens your e-mail app (on iPhone, Mail or the e-mail app you set as default) with a ready message to our address containing only the old ID, then deletes. If sending is off and nothing was sent since your last deletion, there is nothing to ask for, so it deletes on the phone without e-mail. When you send it, we delete the usage statistics already sent under that ID from Google Analytics (Google may take a few days to complete it) and reply within one month. Crash reports already sent cannot be deleted one by one; they disappear at the end of the 90 days above.</li>
 <li><strong>This phone only</strong>: deletes on the phone only, without e-mail.</li>
@@ -89,7 +102,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <p>The data is not linked to your name or an account, so the ID in that message is the only way we can find it. If the app cannot read the old ID or cannot open an e-mail app, it deletes nothing and tells you, so the old ID is not lost; try again later. Uninstalling the app also ends the installation's IDs: installed again, the app gets new ones. For any other request, write to the e-mail address at the end of this page.</p>
 
 <h2 id="en-gdpr">Users in the EU, the EEA, the UK and Switzerland (GDPR)</h2>
-<p>If the phone's SIM, mobile network, language region or time zone points to the EU, the EEA, the UK or Switzerland (on iPhone, which does not tell apps the SIM or network country: the region setting, the region of one of its languages or the time zone), the app asks whether it may send usage statistics and crash reports, every time it opens until you answer, and sends nothing and makes no connection to Google before you answer (on iPhone, Firebase is not even started before you say yes). "Send" and "Don't send" weigh the same, and the timer works the same with either. You can change your answer at any time with the switch above.</p>
+<p>If the phone's SIM, mobile network, language region or time zone points to the EU, the EEA, the UK or Switzerland (on iPhone, which does not tell apps the SIM or network country: the region setting, the region of one of its languages or the time zone), the app asks whether it may send usage statistics and crash reports, every time it opens until you answer, and sends nothing and makes no connection to Google before you answer (on iPhone, Firebase is not even started before you say yes). "Send" and "Don't send" weigh the same, and the timer works the same with either. You can change your answer at any time with the switch above. The app never measures ads in these regions and never uses the advertising ID there (see <a href="#en-ads">Ad measurement</a>).</p>
 <ul>
 <li><strong>Controller:</strong> Artify Inc. (contact below). Google acts as our processor.</li>
 <li><strong>Purpose and legal basis:</strong> usage statistics and crash reports are processed only with your consent (Art. 6(1)(a) GDPR / UK GDPR), to fix crashes and understand how the timer is used. Withdrawing consent does not affect processing done before.</li>
@@ -108,12 +121,13 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <li><strong>Exact alarm</strong>: to ring at the exact second a countdown ends.</li>
 <li><strong>Vibration</strong>: the alarm vibrates in the rhythm of its beeps.</li>
 <li><strong>Internet and network state</strong>, and the permissions Firebase adds to send data (keeping the phone awake for a moment, asking Google Play how the app was installed): only for Firebase (usage statistics and crash reports). The timer does not need the internet.</li>
+<li><strong>Advertising ID</strong>: only for ad measurement, outside the EU, the EEA, the UK and Switzerland (see <a href="#en-ads">Ad measurement</a>).</li>
 </ul>
 <p id="en-permissions-ios"><strong>iPhone:</strong> the first time you start a countdown, the app asks how it may tell you that the countdown has ended while the app is closed. On iOS 26 and later it asks to ring as an <strong>alarm</strong>, so the end is heard even in silent mode; if you say no, or on earlier versions, it asks for <strong>notifications</strong> and shows the "Time's up!" notification at that second. You can say no to both or change them later in iPhone settings; the timer still rings while the app is open. While the timer runs it is also shown on the Lock Screen and in the Dynamic Island (a Live Activity), which you can turn off in iPhone settings. The alarm, the notification and the Live Activity are made on your phone and send nothing. Sound and vibration need no permission on iPhone, and the internet is used only by Firebase (usage statistics and crash reports).</p>
 <p>The app does not read your contacts, photos, location, microphone, camera or other apps.</p>
 
 <h2 id="en-children">Children</h2>
-<p>The app is meant for students aged 13 and over, is not directed at children under 13, and does not knowingly collect data from children under 13. The app does not ask your age, so the data described above is the same for everyone and never includes a name, contact details or precise location. If you are under 14 in Korea, or under the age of digital consent in your country, please check with a parent or guardian, or turn "Send usage statistics and crash reports" off.</p>
+<p>The app is meant for students aged 13 and over, is not directed at children under 13, and does not knowingly collect data from children under 13. The app does not ask your age, so the data described above is the same for everyone and never includes a name, contact details or precise location. The advertising ID (Android) is used only to measure our own ads, never to show or personalize ads. If you are under 14 in Korea, or under the age of digital consent in your country, please check with a parent or guardian, or turn "Send usage statistics and crash reports" off.</p>
 
 <h2 id="en-korea">Users in Korea</h2>
 <ul>
@@ -133,11 +147,11 @@ td{hyphens:auto;-webkit-hyphens:auto}
 
 <article id="ko" lang="ko">
 <h1>개인정보 처리방침 — 순공타이머</h1>
-<p>최종 수정일: 2026년 12월 5일</p>
+<p>최종 수정일: 2026년 12월 7일</p>
 <p>순공타이머(영문명 Solid Study, 1.0.1까지는 Pure Study, 이하 "앱")는 Artify Inc.가 만든 Android·iPhone용 공부 타이머입니다. 책상 위 타이머 하나로 카운트다운이나 스톱워치를 쓰고, 날짜별 순공시간을 기록합니다. Google Play와 App Store에서 같은 앱이며 데이터도 똑같이 다룹니다. Android와 iPhone이 다른 부분은 따로 적었습니다. 이 방침은 앱이 어떤 데이터를 쓰는지 설명합니다.</p>
 
 <h2 id="ko-summary">요약</h2>
-<p>타이머는 가입이나 로그인 없이 폰 안에서만 동작합니다. 타이머와 날짜별 순공시간은 폰에(백업을 켰다면 본인의 Android 백업, iPhone의 iCloud·컴퓨터 백업에도) 남습니다. 오류를 고치고 타이머가 어떻게 쓰이는지 알기 위해, 앱은 사용 통계와 오류(크래시) 보고를 Google Firebase로 보냅니다. 이 데이터는 이 설치의 무작위 식별자에만 연결되며, 이름·이메일·전화번호·정확한 위치와는 연결되지 않습니다. 앱은 광고 ID(Android 광고 ID, iPhone의 IDFA)를 쓰지 않고, 추적 허용을 묻지 않으며, 광고도 없습니다. 선택 구독인 순공타이머 플러스는 App Store나 Google Play에서 사고 결제하며, 앱은 카드나 스토어 계정 정보를 받지 않습니다(<a href="#ko-subscription">구독</a> 참고). EU·EEA·영국·스위스에서는 먼저 묻고, 동의하기 전에는 아무것도 보내지 않습니다. 어디서나 앱 안에서 전송을 끄고 사용 데이터 삭제를 요청할 수 있습니다.</p>
+<p>타이머는 가입이나 로그인 없이 폰 안에서만 동작합니다. 타이머와 날짜별 순공시간은 폰에(백업을 켰다면 본인의 Android 백업, iPhone의 iCloud·컴퓨터 백업에도) 남습니다. 오류를 고치고 타이머가 어떻게 쓰이는지 알기 위해, 앱은 사용 통계와 오류(크래시) 보고를 Google Firebase로 보냅니다. 이 데이터는 이 설치의 무작위 식별자에만 연결되며, 이름·이메일·전화번호·정확한 위치와는 연결되지 않습니다. 앱 안에는 광고가 없습니다. Android에서는 EU·EEA·영국·스위스 밖에서, 저희 구글 광고가 설치나 무료 체험으로 이어졌는지 재기 위해 Android 광고 ID도 쓰며, 맞춤 광고에는 쓰지 않고 끌 수 있습니다(<a href="#ko-ads">광고 성과 측정</a> 참고). iPhone에서는 광고 ID(IDFA)를 쓰지 않고 추적 허용도 묻지 않습니다. 선택 구독인 순공타이머 플러스는 App Store나 Google Play에서 사고 결제하며, 앱은 카드나 스토어 계정 정보를 받지 않습니다(<a href="#ko-subscription">구독</a> 참고). EU·EEA·영국·스위스에서는 먼저 묻고, 동의하기 전에는 아무것도 보내지 않습니다. 어디서나 앱 안에서 전송을 끄고 사용 데이터 삭제를 요청할 수 있습니다.</p>
 
 <h2 id="ko-on-device">폰 안에만 두는 데이터</h2>
 <p>앱은 동작을 위해 다음을 폰에 저장합니다.</p>
@@ -157,7 +171,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <p id="ko-backup-ios"><strong>iPhone:</strong> <strong>날짜별 순공시간</strong>, <strong>무음 설정</strong>, <strong>스킨</strong>, 첫 안내를 봤는지는 iCloud 백업과 컴퓨터(Finder 또는 iTunes)로 하는 iPhone 백업에 포함되어, 그 백업으로 iPhone을 복원하거나 새 iPhone을 설정하면 돌아옵니다. 앱은 달리던 타이머와 사용 통계 전송 여부를 이 백업에서 뺍니다. 이 백업은 iOS가 만들어 사용자 본인의 iCloud 계정이나 컴퓨터에 보관하며, 저희는 보거나 접근할 수 없습니다. iPhone 설정(내 이름 › iCloud › iCloud 백업)에서 iCloud 백업을 끄거나 지울 수 있고, iCloud 백업의 보관과 삭제는 Apple의 약관을 따릅니다.</p>
 
 <h2 id="ko-firebase">Google Firebase로 보내는 데이터</h2>
-<p>앱은 Android와 iPhone 모두 Google Firebase의 두 서비스, <strong>Analytics</strong>(사용 통계)와 <strong>Crashlytics</strong>(오류 보고)를 쓰고, 두 곳에서 같은 이벤트를 같은 내용으로 보냅니다. Firebase 말고 앱이 인터넷에 연결하는 곳은 플러스 구독을 위한 App Store나 Google Play뿐입니다(<a href="#ko-subscription">구독</a> 참고).</p>
+<p>앱은 Android와 iPhone 모두 Google Firebase의 두 서비스, <strong>Analytics</strong>(사용 통계)와 <strong>Crashlytics</strong>(오류 보고)를 쓰고, 두 곳에서 같은 이벤트를 같은 내용으로 보냅니다(Android에서는 EU·EEA·영국·스위스 밖에서 광고 ID도. <a href="#ko-ads">광고 성과 측정</a> 참고). Firebase 말고 앱이 인터넷에 연결하는 곳은 플러스 구독을 위한 App Store나 Google Play뿐입니다(<a href="#ko-subscription">구독</a> 참고).</p>
 <div class="table"><table><thead><tr><th>항목</th><th>구체적으로</th><th>목적</th></tr></thead><tbody>
 <tr><td>타이머 사용</td><td><code>timer_start</code>: 큰 버튼으로 타이머를 시작할 때. 스톱워치인지 카운트다운인지, 멈췄던 것을 이어 가는지, 카운트다운이면 맞춘 시간(분 단위). <code>countdown_done</code>: 카운트다운이 0이 됐을 때, 맞춘 시간(분 단위).</td><td>카운트다운과 스톱워치 중 무엇을 쓰는지, 카운트다운을 끝까지 하는지 알기 위해</td></tr>
 <tr><td>하루 순공시간 구간</td><td><code>study_day</code>: 순공시간이 있었던 날 이후 처음 앱을 열 때. <code>1-2h</code> 같은 구간(0–30분, 30분–1시간, 1–2시간, 2–3시간, 3–4시간, 4–6시간, 6–8시간, 8시간 이상 중 하나)과 그날이 며칠 전인지만, 최근 7일 이내로 보냅니다. 정확한 시간과 오늘 기록은 보내지 않습니다.</td><td>앱으로 얼마나 공부하는지 알기 위해</td></tr>
@@ -168,19 +182,30 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <tr><td>오류</td><td>앱이 멈췄을 때의 기술 기록(스택 트레이스), 그때의 앱 상태, 직전의 사용 이벤트</td><td>오류를 찾아 고치기 위해</td></tr>
 <tr><td>대략적인 위치</td><td>Google이 기기의 IP 주소로 추정한 국가와 도시(Google Analytics는 IP 주소를 저장하지 않음)</td><td>어느 나라에서 쓰는지 알기 위해</td></tr>
 <tr><td>앱 식별자</td><td>Firebase가 이 설치에 만드는 무작위 식별자(Firebase 설치 ID, Analytics 앱 인스턴스 ID, Crashlytics 설치 ID)</td><td>누구인지 모르는 채로 사용자 수와 오류 수를 세기 위해</td></tr>
+<tr><td>광고 ID (Android만)</td><td>Android 광고 ID를 위 이벤트와 함께. EU·EEA·영국·스위스 밖에서, "광고 성과 측정"이 켜져 있을 때만(<a href="#ko-ads">광고 성과 측정</a> 참고)</td><td>저희 구글 광고가 설치나 무료 체험으로 이어졌는지 재기 위해. 맞춤 광고에는 쓰지 않음</td></tr>
 </tbody></table></div>
-<p>앱은 이름, 이메일 주소, 전화번호, 연락처, 사진, 파일, 정확한 위치(위치 권한이 없음), 정확한 순공시간을 보내지 않습니다. 광고 ID도 수집하지 않습니다. Android에서는 광고 ID 권한을 앱에서 제거했습니다. iPhone에서는 Firebase Analytics를 광고 ID 기능이 빠진 형태로 넣어서 IDFA(광고 식별자)를 읽지 않고 추적 허용을 묻는 창(앱 추적 투명성)도 띄우지 않으며, Analytics의 IDFV(앱 개발자 식별자) 수집도 꺼 두었습니다. 두 곳 모두 광고 저장·광고용 사용자 데이터·광고 개인화 동의는 항상 "거부"로 두고, 자동 화면 조회 기록도 꺼 두었습니다.</p>
-<p>데이터는 암호화(HTTPS)되어 Google로 전송되고, Google이 저희를 대신해 수탁자로 처리합니다. 데이터를 판매하지 않으며 광고 목적으로 누구와도 공유하지 않습니다. Google의 데이터 사용: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> · Firebase 개인정보와 보안: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
+<p>앱은 이름, 이메일 주소, 전화번호, 연락처, 사진, 파일, 정확한 위치(위치 권한이 없음), 정확한 순공시간을 보내지 않습니다. iPhone에서는 Firebase Analytics를 광고 ID 기능이 빠진 형태로 넣어서 IDFA(광고 식별자)를 읽지 않고 추적 허용을 묻는 창(앱 추적 투명성)도 띄우지 않으며, Analytics의 IDFV(앱 개발자 식별자) 수집도 꺼 두었습니다. Android에서는 광고 ID를 광고 성과 측정에만 쓰며(<a href="#ko-ads">광고 성과 측정</a> 참고), Privacy Sandbox 광고 기여 권한은 앱에서 제거했습니다. 두 곳 모두 광고 개인화 동의는 항상 "거부"로 두고 자동 화면 조회 기록도 꺼 두었습니다. 광고 저장·광고용 사용자 데이터 동의는 iPhone에서는 항상, Android에서는 광고 성과 측정이 켜진 동안 말고는 "거부"입니다.</p>
+<p>데이터는 암호화(HTTPS)되어 Google로 전송되고, Google이 저희를 대신해 수탁자로 처리합니다. 데이터를 판매하지 않습니다. Android에서 광고 성과 측정이 켜져 있으면, 어느 광고가 설치와 무료 체험으로 이어졌는지 구글 애즈가 저희에게 알려 줄 수 있도록 Google Analytics가 광고 ID와 위 이벤트(특히 무료 체험 시작)를 저희 구글 애즈 계정에 넘깁니다. 그 밖에는 광고 목적으로 누구에게도 데이터를 주지 않으며, 맞춤 광고에는 쓰지 않습니다. Google의 데이터 사용: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> · Firebase 개인정보와 보안: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></p>
 <p id="ko-transfers"><strong>처리 위탁과 국외 이전:</strong> 위 데이터의 처리는 Google LLC(Firebase)에 위탁하며, 앱을 쓰는 동안 네트워크를 통해 수시로 전송되어 미국 등 Google의 서버에서 처리될 수 있습니다. 보관 기간은 아래와 같고, 아래 스위치로 전송을 거부할 수 있습니다. EEA·영국·스위스의 데이터에는 Firebase 데이터 처리 약관의 국외 이전 보호 조치(EU 표준계약조항 등)가 적용됩니다.</p>
 <div class="table"><table><tbody>
-<tr><th>이전받는 자</th><td>Google LLC (Firebase) — 문의: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></td></tr>
+<tr><th>이전받는 자</th><td>Google LLC (Firebase, Android 광고 성과 측정은 Google Ads) — 문의: <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a></td></tr>
 <tr><th>이전 국가</th><td>미국 등 Google 데이터센터가 있는 국가</td></tr>
 <tr><th>이전 일시와 방법</th><td>앱을 쓰는 동안 수시로, 네트워크(HTTPS)로 전송</td></tr>
 <tr><th>이전 항목</th><td>위 "Google Firebase로 보내는 데이터" 표의 항목</td></tr>
-<tr><th>이용 목적·보유 기간</th><td>사용 통계·오류 보고 처리 — 아래 "보관 기간"까지</td></tr>
-<tr><th>거부 방법과 효과</th><td>방패 버튼 › "사용 통계·오류 보고 보내기"를 끄면 이전되지 않으며, 타이머는 똑같이 쓸 수 있습니다.</td></tr>
+<tr><th>이용 목적·보유 기간</th><td>사용 통계·오류 보고 처리, Android의 광고 성과 측정 — 아래 "보관 기간"까지</td></tr>
+<tr><th>거부 방법과 효과</th><td>방패 버튼 › "사용 통계·오류 보고 보내기"를 끄면 이전되지 않으며, 타이머는 똑같이 쓸 수 있습니다. 광고 ID만 막으려면 "광고 성과 측정"을 끕니다(Android).</td></tr>
 </tbody></table></div>
-<p id="ko-basis"><strong>처리 근거:</strong> EU·EEA·영국·스위스에서는 동의가 있을 때만 처리합니다(아래 참고). 그 밖의 지역에서는 앱을 유지하고 고치는 데 필요한 가명의 기술 데이터로 한정해 기본으로 켜 두며(한국: 개인정보 보호법 제15조 제1항 제6호, 그 밖의 지역: 법이 정하는 경우 정당한 이익), 언제든 끌 수 있습니다.</p>
+<p id="ko-basis"><strong>처리 근거:</strong> EU·EEA·영국·스위스에서는 동의가 있을 때만 처리합니다(아래 참고). 그 밖의 지역에서는 앱을 유지하고 고치는 데 필요한 가명의 기술 데이터로 한정해 기본으로 켜 두며(한국: 개인정보 보호법 제15조 제1항 제6호, 그 밖의 지역: 법이 정하는 경우 정당한 이익), 언제든 끌 수 있습니다. Android의 광고 성과 측정(<a href="#ko-ads">광고 성과 측정</a> 참고)도 그 지역에서는 저희 광고를 재기 위해 기본으로 켜 두며, 따로 언제든 끌 수 있습니다.</p>
+
+<h2 id="ko-ads">광고 성과 측정 (Android)</h2>
+<p>저희는 구글 애즈로 앱을 광고합니다. 광고가 설치나 무료 체험으로 이어졌는지 알기 위해, Android 앱은 Google Analytics가 위 이벤트와 함께 폰의 <strong>광고 ID</strong>를 쓰도록 하고, 그 결과가 저희 구글 애즈 계정에 전환으로 잡힙니다. Google 동의 모드로는 "광고 저장"과 "광고용 사용자 데이터"를 허용하는 것이고, "광고 개인화"는 항상 거부합니다. 그래서 이 데이터로 맞춤 광고를 보여 주거나 광고 대상 목록을 만들지 않으며, 앱 안에도 광고가 없습니다.</p>
+<ul>
+<li><strong>EU·EEA·영국·스위스 밖에서만.</strong> 이 지역에서는 사용 통계에 동의해도 광고 측정을 하지 않고, 아래 스위치도 보이지 않습니다.</li>
+<li><strong>사용 통계가 켜져 있고</strong>, 앱의 개인정보 창(방패 버튼)의 <strong>광고 성과 측정</strong> 스위치가 켜져 있을 때만. 끄기 전까지 켜져 있으며, 끄면 그 순간부터 광고 ID를 쓰지 않고 사용 통계는 설정한 그대로입니다.</li>
+<li>Android 설정(폰에 따라 설정 › Google › 모든 서비스 › 광고, 또는 설정 › 개인정보 보호 › 광고)에서 광고 ID를 재설정하거나 삭제할 수도 있습니다.</li>
+<li>iPhone에는 해당하지 않습니다. iPhone 앱은 광고 ID를 쓰지 않습니다.</li>
+</ul>
+<p>구글 애즈는 이 데이터를 Google 정책(<a href="https://policies.google.com/technologies/partner-sites">Google 서비스를 사용하는 사이트나 앱의 정보를 Google이 사용하는 방법</a>)에 따라 다룹니다. 보관은 아래 사용 통계와 같습니다.</p>
 
 <h2 id="ko-subscription">구독 (순공타이머 플러스)</h2>
 <p>플러스는 타이머의 스킨을 여는 선택 자동 갱신 구독이며, 조건은 <a href="https://artifyapp.com/sungong-timer-terms.html">이용약관</a>에 있습니다. 앱에는 계정이 없고, 구독을 위한 저희 서버도 없습니다.</p>
@@ -192,6 +217,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <ul>
 <li>사용 통계: 설치에 연결된 이벤트는 최대 14개월 뒤 자동 삭제. 더 이상 어떤 설치도 가리키지 않는 보고서의 합계(예: "지난달 끝까지 마친 카운트다운 수")는 더 오래 남을 수 있습니다.</li>
 <li>오류 보고: 최대 90일 뒤 자동 삭제</li>
+<li>광고 성과 측정(Android): 광고 ID는 위 사용 통계와 함께 최대 14개월 보관합니다. 구글 애즈가 저희에게 알려 주는 전환 수는 저희 광고 계정의 보고서로 남습니다.</li>
 <li>폰과 폰 백업(Android 백업, iCloud·컴퓨터 백업)의 데이터: 사용자가 지울 때까지(위 참고)</li>
 </ul>
 
@@ -199,7 +225,8 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <p>화면 오른쪽 위 무음 버튼 옆의 <strong>방패 버튼</strong>을 누르면 <strong>개인정보</strong> 창이 열립니다.</p>
 <ul>
 <li><strong>사용 통계·오류 보고 보내기</strong>(스위치): 끄면 그 순간부터, 그리고 이후 앱을 열 때마다 사용 통계와 오류 보고를 보내지 않으며, 폰에 남아 아직 보내지 않은 오류 보고는 지웁니다. 꺼 둔 채 앱을 열면 Android와 iPhone 모두 Google로 아무 연결도 하지 않습니다(iPhone에서는 Firebase를 아예 시작하지 않습니다). 예외: 전에 보낸 적이 있는데 아래 삭제를 요청하면, 예전 식별자를 지우려고 Firebase에 연결합니다(iPhone에서는 그러려고 Firebase를 시작하며, 앱을 닫을 때까지 켜져 있습니다). 켜든 끄든 타이머는 똑같이 쓸 수 있고, 언제든 다시 켤 수 있습니다. 아래의 데이터 삭제는 전송을 끄지 않으니, 끄려면 이 스위치를 쓰세요.</li>
-<li id="ko-delete"><strong>내 사용 데이터 삭제 요청</strong>: 폰에 남아 아직 보내지 않은 사용 통계와 오류 보고를 지우고 이 설치의 식별자를 새로 만들어, 이미 보낸 데이터가 더는 이 폰과 연결되지 않게 합니다. 순공시간 기록은 그대로 남습니다.
+<li><strong>광고 성과 측정</strong>(스위치, Android만, EU·EEA·영국·스위스 밖에서만): 끄면 저희 광고를 재는 데 광고 ID를 더는 쓰지 않습니다(<a href="#ko-ads">광고 성과 측정</a> 참고). 사용 통계를 끄면 아무것도 보내지 않으므로 이 스위치는 흐려집니다.</li>
+<li id="ko-delete"><strong>내 사용 데이터 삭제 요청</strong>: 폰에 남아 아직 보내지 않은 사용 통계와 오류 보고를 지우고 이 설치의 식별자를 새로 만들어, 이미 보낸 데이터가 그 식별자로는 더는 이 폰과 연결되지 않게 합니다. Android 광고 ID는 앱이 아니라 폰의 것이라 앱이 새로 만들 수 없으니, 광고 성과 측정이 켜져 있었다면 Android 설정에서 광고 ID도 재설정하거나 삭제하세요(<a href="#ko-ads">광고 성과 측정</a> 참고). 순공시간 기록은 그대로 남습니다.
 <ul>
 <li><strong>지우고 메일로 요청</strong>: 앱이 먼저 예전 식별자만 담긴 메일을 저희 주소로 써서 메일 앱(iPhone에서는 Mail 또는 기본으로 정한 메일 앱)을 연 뒤 지웁니다. 전송이 꺼져 있고 마지막 삭제 뒤로 보낸 것이 없으면 요청할 것이 없으므로 메일 없이 폰에서만 지웁니다. 그 메일을 보내 주시면 그 식별자로 이미 보낸 사용 통계를 Google Analytics에서 삭제하고(Google에서 완료까지 며칠 걸릴 수 있음) 한 달 안에 답장합니다. 이미 보낸 오류 보고는 하나씩 지울 수 없어서 위 90일이 지나면 사라집니다.</li>
 <li><strong>이 폰에서만</strong>: 메일 없이 폰에서만 지웁니다.</li>
@@ -208,7 +235,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <p>데이터가 이름이나 계정과 연결되어 있지 않아서, 저희가 데이터를 찾을 수 있는 방법은 그 메일 속 식별자뿐입니다. 예전 식별자를 읽지 못하거나 메일 앱을 열 수 없으면, 식별자를 잃지 않도록 아무것도 지우지 않고 알려 드립니다. 잠시 뒤에 다시 해 주세요. 앱을 지우면 이 설치의 식별자도 더 쓰지 않으며, 다시 설치하면 새 식별자를 받습니다. 그 밖의 열람·정정·삭제·처리정지 요청은 이 페이지 끝의 메일로 보내 주세요.</p>
 
 <h2 id="ko-gdpr">EU·EEA·영국·스위스 사용자 (GDPR)</h2>
-<p>폰의 SIM, 통신망, 언어 지역, 시간대 중 하나라도 EU·EEA·영국·스위스를 가리키면(iPhone은 앱에 SIM·통신망 국가를 알려 주지 않아서 지역 설정, 언어별 지역, 시간대로 봅니다), 앱은 답할 때까지 열 때마다 사용 통계와 오류 보고를 보내도 되는지 묻고, 답하기 전에는 아무것도 보내지 않고 Google로 연결도 하지 않습니다(iPhone에서는 "보내기"를 고르기 전에는 Firebase를 시작하지도 않습니다). "보내기"와 "보내지 않기"는 똑같이 고를 수 있고, 어느 쪽이든 타이머는 똑같이 쓸 수 있습니다. 답은 위 스위치로 언제든 바꿀 수 있습니다.</p>
+<p>폰의 SIM, 통신망, 언어 지역, 시간대 중 하나라도 EU·EEA·영국·스위스를 가리키면(iPhone은 앱에 SIM·통신망 국가를 알려 주지 않아서 지역 설정, 언어별 지역, 시간대로 봅니다), 앱은 답할 때까지 열 때마다 사용 통계와 오류 보고를 보내도 되는지 묻고, 답하기 전에는 아무것도 보내지 않고 Google로 연결도 하지 않습니다(iPhone에서는 "보내기"를 고르기 전에는 Firebase를 시작하지도 않습니다). "보내기"와 "보내지 않기"는 똑같이 고를 수 있고, 어느 쪽이든 타이머는 똑같이 쓸 수 있습니다. 답은 위 스위치로 언제든 바꿀 수 있습니다. 이 지역에서는 광고 측정을 하지 않고 광고 ID도 쓰지 않습니다(<a href="#ko-ads">광고 성과 측정</a> 참고).</p>
 <ul>
 <li><strong>개인정보처리자(컨트롤러):</strong> Artify Inc.(아래 연락처). Google은 수탁자로 처리합니다.</li>
 <li><strong>목적과 법적 근거:</strong> 사용 통계와 오류 보고는 오류를 고치고 타이머가 어떻게 쓰이는지 알기 위해, 사용자의 동의(GDPR·영국 GDPR 제6조 제1항 (a))가 있을 때만 처리합니다. 동의를 철회해도 그 전의 처리에는 영향이 없습니다.</li>
@@ -227,12 +254,13 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <li><strong>정확한 알람</strong>: 카운트다운이 끝나는 바로 그 초에 울리기 위해 씁니다.</li>
 <li><strong>진동</strong>: 알람음 박자에 맞춰 진동합니다.</li>
 <li><strong>인터넷·네트워크 상태</strong>, 그리고 Firebase가 전송을 위해 더하는 권한(잠시 화면이 꺼져도 동작 유지, Google Play에 설치 경로 묻기): Firebase(사용 통계와 오류 보고)에만 씁니다. 타이머는 인터넷이 필요 없습니다.</li>
+<li><strong>광고 ID</strong>: EU·EEA·영국·스위스 밖에서 광고 성과 측정에만 씁니다(<a href="#ko-ads">광고 성과 측정</a> 참고).</li>
 </ul>
 <p id="ko-permissions-ios"><strong>iPhone:</strong> 처음 카운트다운을 시작할 때, 앱이 닫힌 사이 카운트다운이 끝난 것을 어떻게 알릴지 묻습니다. iOS 26 이상에서는 무음 모드에서도 들리도록 <strong>알람</strong>으로 울려도 되는지 묻고, 허용하지 않거나 그 이전 버전이면 <strong>알림</strong> 권한을 물어 끝나는 바로 그 초에 "시간 끝!" 알림을 띄웁니다. 둘 다 허용하지 않거나 나중에 iPhone 설정에서 바꿀 수 있고, 앱이 열려 있으면 권한 없이도 알람이 울립니다. 타이머가 도는 동안에는 잠금화면과 다이내믹 아일랜드에도 타이머가 보이며(실시간 현황), iPhone 설정에서 끌 수 있습니다. 알람 · 알림 · 실시간 현황은 폰에서 앱이 직접 만드는 것이고 아무것도 보내지 않습니다. 소리와 진동은 iPhone에서 권한이 필요 없고, 인터넷은 Firebase(사용 통계와 오류 보고)에만 씁니다.</p>
 <p>앱은 연락처, 사진, 위치, 마이크, 카메라, 다른 앱의 내용을 읽지 않습니다.</p>
 
 <h2 id="ko-children">아동</h2>
-<p>앱은 13세 이상 학생을 위한 것으로, 13세 미만 아동을 대상으로 하지 않으며 13세 미만 아동의 데이터를 알면서 수집하지 않습니다. 앱은 나이를 묻지 않으므로 위 데이터는 모든 사용자에게 같고 이름·연락처·정확한 위치를 포함하지 않습니다. 한국에서 만 14세 미만이거나 사는 나라에서 스스로 동의할 수 있는 나이가 안 되었다면, 부모님이나 보호자와 함께 확인하거나 "사용 통계·오류 보고 보내기"를 꺼 주세요.</p>
+<p>앱은 13세 이상 학생을 위한 것으로, 13세 미만 아동을 대상으로 하지 않으며 13세 미만 아동의 데이터를 알면서 수집하지 않습니다. 앱은 나이를 묻지 않으므로 위 데이터는 모든 사용자에게 같고 이름·연락처·정확한 위치를 포함하지 않습니다. 광고 ID(Android)는 저희 광고를 재는 데만 쓰고, 광고를 보여 주거나 맞춤화하는 데는 쓰지 않습니다. 한국에서 만 14세 미만이거나 사는 나라에서 스스로 동의할 수 있는 나이가 안 되었다면, 부모님이나 보호자와 함께 확인하거나 "사용 통계·오류 보고 보내기"를 꺼 주세요.</p>
 
 <h2 id="ko-korea">한국 사용자 안내</h2>
 <ul>
