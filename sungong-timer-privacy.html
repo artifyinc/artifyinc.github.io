@@ -22,7 +22,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 
 <article id="en" lang="en">
 <h1>Privacy Policy — Solid Study (순공타이머)</h1>
-<p>Last updated: December 7, 2026</p>
+<p>Last updated: December 22, 2026</p>
 <p>Solid Study (순공타이머, "the app"; named Pure Study up to version 1.0.1) is a study timer for Android and iPhone by Artify Inc.: one desk timer that counts down or up and keeps your study time for each day. It is the same app on Google Play and on the App Store and uses data the same way on both; where Android and iPhone differ, this policy says so. This policy explains what data the app uses.</p>
 
 <h2 id="en-summary">Summary</h2>
@@ -34,23 +34,23 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <li><strong>The timer</strong>: whether it is stopped, running or ringing, stopwatch or countdown, when the current run started, how much time it had, and the time you set;</li>
 <li><strong>Your study time for each day</strong>: the total study time of each date;</li>
 <li><strong>The mute switch</strong>: whether the button clicks and alarm sound are on;</li>
-<li><strong>Your skin and the introduction</strong>: which skin the timer wears, whether a skin was taken off when Plus ended (so the app tells you once), whether you have seen the first-run introduction, and when the subscription offer was last shown (so it comes back at most every few days);</li>
-<li><strong>Whether Plus is open</strong>: what the App Store or Google Play said last, so the skins stay right while you are offline;</li>
+<li><strong>Your skin, background and the introduction</strong>: which skin the timer wears, which background you chose, whether a skin or background was taken off when Plus ended (so the app tells you once), whether you have seen the first-run introduction, and when the subscription offer was last shown (so it comes back at most every few days);</li>
+<li><strong>Whether Plus is open</strong>: what the App Store or Google Play said last, so the skins and backgrounds stay right while you are offline;</li>
 <li><strong>Your choice about usage statistics</strong>, the last day whose study time range was sent (see below), and the ID usage statistics were last sent under, so you can still ask for that data to be deleted after you turn sending off (on iPhone, also whether Firebase was ever started on this phone).</li>
 </ul>
-<p>The app does not send any of this to us. It is deleted when you delete the app (or, on Android, clear its data in settings). If a backup is on (see below), your study time, mute switch, skin and whether you have seen the introduction come back from it: on Android when you install the app again, on iPhone when you restore your iPhone or set up a new one from a backup.</p>
+<p>The app does not send any of this to us. It is deleted when you delete the app (or, on Android, clear its data in settings). If a backup is on (see below), your study time, mute switch, skin, background and whether you have seen the introduction come back from it: on Android when you install the app again, on iPhone when you restore your iPhone or set up a new one from a backup.</p>
 <p>When a countdown ends while the app is closed, the "Time's up!" notification is made by the app on your phone; it does not come from a server.</p>
 
 <h2 id="en-backup">Phone backup</h2>
-<p><strong>Android:</strong> so that you keep your history when you change phones, your <strong>study time for each day</strong>, the <strong>mute switch</strong>, your <strong>skin</strong> and whether you have seen the introduction are included in Android's backup to your Google account and in phone-to-phone transfer. The running timer and your choice about usage statistics are not included. This backup is made by Android and kept in your own Google account; we cannot see or access it. You can turn it off or delete it in Android settings (Google › Backup); Google keeps and deletes it under its own terms (for example, backups of a phone not used for a long time expire).</p>
-<p id="en-backup-ios"><strong>iPhone:</strong> your <strong>study time for each day</strong>, the <strong>mute switch</strong>, your <strong>skin</strong> and whether you have seen the introduction are included in iCloud Backup and in backups of the iPhone to a computer (Finder or iTunes), so they come back when you restore your iPhone or set up a new one from such a backup. The app leaves the running timer and your choice about usage statistics out of these backups. They are made by iOS and kept in your own iCloud account or on your own computer; we cannot see or access them. You can turn iCloud Backup off or delete a backup in iPhone settings (your name › iCloud › iCloud Backup); Apple keeps and deletes iCloud backups under its own terms.</p>
+<p><strong>Android:</strong> so that you keep your history when you change phones, your <strong>study time for each day</strong>, the <strong>mute switch</strong>, your <strong>skin</strong> and <strong>background</strong>, and whether you have seen the introduction are included in Android's backup to your Google account and in phone-to-phone transfer. The running timer and your choice about usage statistics are not included. This backup is made by Android and kept in your own Google account; we cannot see or access it. You can turn it off or delete it in Android settings (Google › Backup); Google keeps and deletes it under its own terms (for example, backups of a phone not used for a long time expire).</p>
+<p id="en-backup-ios"><strong>iPhone:</strong> your <strong>study time for each day</strong>, the <strong>mute switch</strong>, your <strong>skin</strong> and <strong>background</strong>, and whether you have seen the introduction are included in iCloud Backup and in backups of the iPhone to a computer (Finder or iTunes), so they come back when you restore your iPhone or set up a new one from such a backup. The app leaves the running timer and your choice about usage statistics out of these backups. They are made by iOS and kept in your own iCloud account or on your own computer; we cannot see or access them. You can turn iCloud Backup off or delete a backup in iPhone settings (your name › iCloud › iCloud Backup); Apple keeps and deletes iCloud backups under its own terms.</p>
 
 <h2 id="en-firebase">Data sent to Google Firebase</h2>
 <p>The app uses two Google Firebase services: <strong>Analytics</strong> (usage statistics) and <strong>Crashlytics</strong> (crash reports), on Android and on iPhone alike, and sends the same events with the same details on both (on Android, outside the EU, the EEA, the UK and Switzerland, also the advertising ID: see <a href="#en-ads">Ad measurement</a>). Besides Firebase, the app goes online only to the App Store or Google Play for the Plus subscription (see <a href="#en-subscription">Subscription</a>).</p>
 <div class="table"><table><thead><tr><th>Data</th><th>What exactly</th><th>Why</th></tr></thead><tbody>
 <tr><td>Timer use</td><td><code>timer_start</code> when the big button starts the timer: stopwatch or countdown, whether a paused run goes on, and for a countdown the time set in whole minutes. <code>countdown_done</code> when a countdown reaches zero, with the time set in minutes.</td><td>see whether the timer is used as a countdown or a stopwatch and whether countdowns are finished</td></tr>
 <tr><td>Daily study time range</td><td><code>study_day</code>, at the first open after a day with study time: only a range such as <code>1-2h</code> (one of 0–30 min, 30 min–1 h, 1–2 h, 2–3 h, 3–4 h, 4–6 h, 6–8 h, 8 h+) and how many days ago that day was, for at most the last 7 days. Never the exact time, and never today.</td><td>see how much people study with the app</td></tr>
-<tr><td>Skins and the subscription screen</td><td><code>skin_select</code> with the skin chosen (such as <code>night</code>); <code>onboarding_complete</code> when the first-run introduction ends; <code>paywall_view</code> when the subscription offer is shown, with where it was opened (<code>onboarding</code>, <code>locked_skin</code>, <code>reminder</code> or <code>skins</code>)</td><td>see which skins people like and whether the introduction and the offer work</td></tr>
+<tr><td>Skins and the subscription screen</td><td><code>skin_select</code> with the skin or background chosen (such as <code>night</code>); <code>onboarding_complete</code> when the first-run introduction ends; <code>paywall_view</code> when the subscription offer is shown, with where it was opened (<code>onboarding</code>, <code>locked_skin</code>, <code>reminder</code>, <code>skins</code> or <code>plus_button</code>)</td><td>see which skins and backgrounds people like and whether the introduction and the offer work</td></tr>
 <tr><td>Subscription start</td><td><code>trial_start</code> or <code>subscription_start</code> once when Plus is bought in the app, with the plan (<code>monthly</code> or <code>yearly</code>). With it, Firebase Analytics records the purchase itself (<code>in_app_purchase</code>: the product, its price and currency, and the store's transaction number). Never your card, your store account or your name</td><td>count free trials and subscriptions</td></tr>
 <tr><td>App activity Analytics records by itself</td><td>first open, app sessions, how long the app was in use, app and Android or iOS updates; on Android also the app's data being cleared or the app being removed, and that the app was installed from Google Play</td><td>count active users and how long they keep using the app</td></tr>
 <tr><td>Device information</td><td>device model and maker, Android or iOS version, app version, language and screen size (with usage statistics and with crash reports)</td><td>see on which phones the app runs and find crashes that happen only on some</td></tr>
@@ -68,7 +68,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <p>We advertise the app with Google Ads. To know whether an ad led to an install or a free trial, the Android app lets Google Analytics use the phone's <strong>advertising ID</strong> with the events above, and those results reach our Google Ads account as conversions. In Google's Consent Mode this means "advertising storage" and "ad user data" are allowed; "ad personalization" is always denied, so the data is never used to show you personalized ads or to build advertising audiences, and the app itself shows no ads.</p>
 <ul>
 <li><strong>Only outside the EU, the EEA, the UK and Switzerland.</strong> There the app never measures ads, even if you said yes to usage statistics, and does not show the switch below.</li>
-<li><strong>Only while usage statistics are on</strong> and the <strong>Measure our ads</strong> switch in the app's Privacy window (shield button) is on. It is on until you turn it off; turned off, the advertising ID is no longer used from that moment, and usage statistics stay as you set them.</li>
+<li><strong>Only while usage statistics are on</strong> and the <strong>Measure our ads</strong> switch in the app's Privacy window (<a href="#en-controls">how to open it</a>) is on. It is on until you turn it off; turned off, the advertising ID is no longer used from that moment, and usage statistics stay as you set them.</li>
 <li>You can also reset or delete the advertising ID in Android settings (Settings › Google › All services › Ads, or Settings › Privacy › Ads, depending on the phone).</li>
 <li>Not on iPhone: the iPhone app does not use the advertising ID.</li>
 </ul>
@@ -89,7 +89,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 </ul>
 
 <h2 id="en-controls">Turning it off and deleting your data</h2>
-<p>Tap the <strong>shield button</strong> at the top right of the screen, next to the mute switch, to open <strong>Privacy</strong>:</p>
+<p>To open <strong>Privacy</strong> in version 1.3.0 and later, open the skins screen from the main screen and tap <strong>Privacy</strong> at the very bottom. In version 1.2.0 and earlier, tap the <strong>shield button</strong> at the top right of the screen, next to the mute switch. There you find:</p>
 <ul>
 <li><strong>Send usage statistics and crash reports</strong> (switch): turned off, the app stops sending usage statistics and crash reports, from that moment and every time it opens afterwards, and crash reports kept on the phone and not yet sent are deleted. When the app opens while it is off, it makes no connection to Google at all, on Android and on iPhone (on iPhone, Firebase is not even started). The one exception: when you ask for your data to be deleted below and something was sent before, the app contacts Firebase to delete the old ID (on iPhone it starts Firebase for that, and it stays started until the app is closed). The timer works exactly the same either way. You can turn it back on at any time. Deleting your data (below) does not turn sending off; use this switch for that.</li>
 <li><strong>Measure our ads</strong> (switch, Android only, outside the EU, the EEA, the UK and Switzerland): turned off, the app no longer lets the advertising ID be used to measure our ads (see <a href="#en-ads">Ad measurement</a>). It is dimmed while usage statistics are off, since nothing is sent then.</li>
@@ -147,7 +147,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 
 <article id="ko" lang="ko">
 <h1>개인정보 처리방침 — 순공타이머</h1>
-<p>최종 수정일: 2026년 12월 7일</p>
+<p>최종 수정일: 2026년 12월 22일</p>
 <p>순공타이머(영문명 Solid Study, 1.0.1까지는 Pure Study, 이하 "앱")는 Artify Inc.가 만든 Android·iPhone용 공부 타이머입니다. 책상 위 타이머 하나로 카운트다운이나 스톱워치를 쓰고, 날짜별 순공시간을 기록합니다. Google Play와 App Store에서 같은 앱이며 데이터도 똑같이 다룹니다. Android와 iPhone이 다른 부분은 따로 적었습니다. 이 방침은 앱이 어떤 데이터를 쓰는지 설명합니다.</p>
 
 <h2 id="ko-summary">요약</h2>
@@ -159,23 +159,23 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <li><strong>타이머 상태</strong>: 멈춤·가는 중·울리는 중, 스톱워치·카운트다운, 지금 회차를 시작한 시각, 남은(쌓인) 시간, 맞춰 둔 시간</li>
 <li><strong>날짜별 순공시간</strong>: 날짜마다의 순공시간 합계</li>
 <li><strong>무음 설정</strong>: 버튼 소리와 알람음을 켰는지</li>
-<li><strong>스킨과 첫 안내</strong>: 타이머가 입은 스킨, 플러스가 끝나 스킨을 벗겼는지(한 번 알려 드리려고), 첫 실행 안내를 봤는지, 구독 제안을 마지막으로 보여 준 때(며칠에 한 번만 다시 보여 주려고)</li>
-<li><strong>플러스가 열려 있는지</strong>: App Store나 Google Play가 마지막으로 알려 준 구독 상태(인터넷이 없을 때도 스킨이 맞게 보이도록)</li>
+<li><strong>스킨, 배경과 첫 안내</strong>: 타이머가 입은 스킨, 고른 배경, 플러스가 끝나 스킨이나 배경을 되돌렸는지(한 번 알려 드리려고), 첫 실행 안내를 봤는지, 구독 제안을 마지막으로 보여 준 때(며칠에 한 번만 다시 보여 주려고)</li>
+<li><strong>플러스가 열려 있는지</strong>: App Store나 Google Play가 마지막으로 알려 준 구독 상태(인터넷이 없을 때도 스킨과 배경이 맞게 보이도록)</li>
 <li><strong>사용 통계 전송 여부</strong>, 순공시간 구간을 마지막으로 보낸 날(아래 참고), 그리고 사용 통계를 마지막으로 보낸 식별자(전송을 끈 뒤에도 그 데이터의 삭제를 요청할 수 있게. iPhone에서는 이 폰에서 Firebase를 시작한 적이 있는지도)</li>
 </ul>
-<p>이 데이터는 저희에게 보내지 않습니다. 앱을 지우면(Android에서는 설정에서 앱 데이터를 지워도) 삭제됩니다. 백업이 켜져 있으면(아래 참고) 순공시간, 무음 설정, 스킨, 첫 안내를 봤는지가 백업에서 돌아옵니다. Android는 앱을 다시 설치할 때, iPhone은 백업으로 iPhone을 복원하거나 새 iPhone을 설정할 때입니다.</p>
+<p>이 데이터는 저희에게 보내지 않습니다. 앱을 지우면(Android에서는 설정에서 앱 데이터를 지워도) 삭제됩니다. 백업이 켜져 있으면(아래 참고) 순공시간, 무음 설정, 스킨, 배경, 첫 안내를 봤는지가 백업에서 돌아옵니다. Android는 앱을 다시 설치할 때, iPhone은 백업으로 iPhone을 복원하거나 새 iPhone을 설정할 때입니다.</p>
 <p>앱이 닫힌 사이 카운트다운이 끝날 때 뜨는 "시간 끝!" 알림은 폰에서 앱이 직접 띄우는 것이며 서버에서 오지 않습니다.</p>
 
 <h2 id="ko-backup">폰 백업</h2>
-<p><strong>Android:</strong> 폰을 바꿔도 기록이 남도록, <strong>날짜별 순공시간</strong>, <strong>무음 설정</strong>, <strong>스킨</strong>, 첫 안내를 봤는지는 Android의 Google 계정 백업과 기기 간 데이터 이전에 포함됩니다. 달리던 타이머와 사용 통계 전송 여부는 포함되지 않습니다. 이 백업은 Android가 만들어 사용자 본인의 Google 계정에 보관하며, 저희는 보거나 접근할 수 없습니다. Android 설정(Google › 백업)에서 끄거나 지울 수 있고, 보관과 삭제는 Google의 약관을 따릅니다(예: 오래 쓰지 않은 폰의 백업은 만료됨).</p>
-<p id="ko-backup-ios"><strong>iPhone:</strong> <strong>날짜별 순공시간</strong>, <strong>무음 설정</strong>, <strong>스킨</strong>, 첫 안내를 봤는지는 iCloud 백업과 컴퓨터(Finder 또는 iTunes)로 하는 iPhone 백업에 포함되어, 그 백업으로 iPhone을 복원하거나 새 iPhone을 설정하면 돌아옵니다. 앱은 달리던 타이머와 사용 통계 전송 여부를 이 백업에서 뺍니다. 이 백업은 iOS가 만들어 사용자 본인의 iCloud 계정이나 컴퓨터에 보관하며, 저희는 보거나 접근할 수 없습니다. iPhone 설정(내 이름 › iCloud › iCloud 백업)에서 iCloud 백업을 끄거나 지울 수 있고, iCloud 백업의 보관과 삭제는 Apple의 약관을 따릅니다.</p>
+<p><strong>Android:</strong> 폰을 바꿔도 기록이 남도록, <strong>날짜별 순공시간</strong>, <strong>무음 설정</strong>, <strong>스킨</strong>, <strong>배경</strong>, 첫 안내를 봤는지는 Android의 Google 계정 백업과 기기 간 데이터 이전에 포함됩니다. 달리던 타이머와 사용 통계 전송 여부는 포함되지 않습니다. 이 백업은 Android가 만들어 사용자 본인의 Google 계정에 보관하며, 저희는 보거나 접근할 수 없습니다. Android 설정(Google › 백업)에서 끄거나 지울 수 있고, 보관과 삭제는 Google의 약관을 따릅니다(예: 오래 쓰지 않은 폰의 백업은 만료됨).</p>
+<p id="ko-backup-ios"><strong>iPhone:</strong> <strong>날짜별 순공시간</strong>, <strong>무음 설정</strong>, <strong>스킨</strong>, <strong>배경</strong>, 첫 안내를 봤는지는 iCloud 백업과 컴퓨터(Finder 또는 iTunes)로 하는 iPhone 백업에 포함되어, 그 백업으로 iPhone을 복원하거나 새 iPhone을 설정하면 돌아옵니다. 앱은 달리던 타이머와 사용 통계 전송 여부를 이 백업에서 뺍니다. 이 백업은 iOS가 만들어 사용자 본인의 iCloud 계정이나 컴퓨터에 보관하며, 저희는 보거나 접근할 수 없습니다. iPhone 설정(내 이름 › iCloud › iCloud 백업)에서 iCloud 백업을 끄거나 지울 수 있고, iCloud 백업의 보관과 삭제는 Apple의 약관을 따릅니다.</p>
 
 <h2 id="ko-firebase">Google Firebase로 보내는 데이터</h2>
 <p>앱은 Android와 iPhone 모두 Google Firebase의 두 서비스, <strong>Analytics</strong>(사용 통계)와 <strong>Crashlytics</strong>(오류 보고)를 쓰고, 두 곳에서 같은 이벤트를 같은 내용으로 보냅니다(Android에서는 EU·EEA·영국·스위스 밖에서 광고 ID도. <a href="#ko-ads">광고 성과 측정</a> 참고). Firebase 말고 앱이 인터넷에 연결하는 곳은 플러스 구독을 위한 App Store나 Google Play뿐입니다(<a href="#ko-subscription">구독</a> 참고).</p>
 <div class="table"><table><thead><tr><th>항목</th><th>구체적으로</th><th>목적</th></tr></thead><tbody>
 <tr><td>타이머 사용</td><td><code>timer_start</code>: 큰 버튼으로 타이머를 시작할 때. 스톱워치인지 카운트다운인지, 멈췄던 것을 이어 가는지, 카운트다운이면 맞춘 시간(분 단위). <code>countdown_done</code>: 카운트다운이 0이 됐을 때, 맞춘 시간(분 단위).</td><td>카운트다운과 스톱워치 중 무엇을 쓰는지, 카운트다운을 끝까지 하는지 알기 위해</td></tr>
 <tr><td>하루 순공시간 구간</td><td><code>study_day</code>: 순공시간이 있었던 날 이후 처음 앱을 열 때. <code>1-2h</code> 같은 구간(0–30분, 30분–1시간, 1–2시간, 2–3시간, 3–4시간, 4–6시간, 6–8시간, 8시간 이상 중 하나)과 그날이 며칠 전인지만, 최근 7일 이내로 보냅니다. 정확한 시간과 오늘 기록은 보내지 않습니다.</td><td>앱으로 얼마나 공부하는지 알기 위해</td></tr>
-<tr><td>스킨과 구독 화면</td><td><code>skin_select</code>: 고른 스킨(예: <code>night</code>). <code>onboarding_complete</code>: 첫 실행 안내를 마쳤을 때. <code>paywall_view</code>: 구독 제안이 보일 때와 연 곳(<code>onboarding</code>, <code>locked_skin</code>, <code>reminder</code>, <code>skins</code> 중 하나)</td><td>어떤 스킨을 좋아하는지, 첫 안내와 구독 제안이 잘 되는지 알기 위해</td></tr>
+<tr><td>스킨과 구독 화면</td><td><code>skin_select</code>: 고른 스킨이나 배경(예: <code>night</code>). <code>onboarding_complete</code>: 첫 실행 안내를 마쳤을 때. <code>paywall_view</code>: 구독 제안이 보일 때와 연 곳(<code>onboarding</code>, <code>locked_skin</code>, <code>reminder</code>, <code>skins</code>, <code>plus_button</code> 중 하나)</td><td>어떤 스킨과 배경을 좋아하는지, 첫 안내와 구독 제안이 잘 되는지 알기 위해</td></tr>
 <tr><td>구독 시작</td><td><code>trial_start</code> 또는 <code>subscription_start</code>: 앱에서 플러스를 샀을 때 한 번, 요금제(<code>monthly</code> 또는 <code>yearly</code>)와 함께. 이때 Firebase Analytics가 구매 기록(<code>in_app_purchase</code>: 상품, 가격과 통화, 스토어의 거래 번호)도 남깁니다. 카드·스토어 계정·이름은 보내지 않습니다</td><td>무료 체험과 구독 수를 세기 위해</td></tr>
 <tr><td>Analytics가 스스로 남기는 앱 활동</td><td>첫 실행, 앱 세션, 앱 사용 시간, 앱·Android 또는 iOS 업데이트. Android에서는 앱 데이터 삭제·앱 제거, Google Play에서 설치했다는 정보도</td><td>사용자 수와 얼마나 계속 쓰는지 알기 위해</td></tr>
 <tr><td>기기 정보</td><td>기기 모델·제조사, Android 또는 iOS 버전, 앱 버전, 언어, 화면 크기(사용 통계와 오류 보고에 함께)</td><td>어떤 폰에서 쓰는지, 일부 폰에서만 나는 오류를 찾기 위해</td></tr>
@@ -193,7 +193,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <tr><th>이전 일시와 방법</th><td>앱을 쓰는 동안 수시로, 네트워크(HTTPS)로 전송</td></tr>
 <tr><th>이전 항목</th><td>위 "Google Firebase로 보내는 데이터" 표의 항목</td></tr>
 <tr><th>이용 목적·보유 기간</th><td>사용 통계·오류 보고 처리, Android의 광고 성과 측정 — 아래 "보관 기간"까지</td></tr>
-<tr><th>거부 방법과 효과</th><td>방패 버튼 › "사용 통계·오류 보고 보내기"를 끄면 이전되지 않으며, 타이머는 똑같이 쓸 수 있습니다. 광고 ID만 막으려면 "광고 성과 측정"을 끕니다(Android).</td></tr>
+<tr><th>거부 방법과 효과</th><td>앱의 개인정보 창(<a href="#ko-controls">여는 방법</a>) › "사용 통계·오류 보고 보내기"를 끄면 이전되지 않으며, 타이머는 똑같이 쓸 수 있습니다. 광고 ID만 막으려면 "광고 성과 측정"을 끕니다(Android).</td></tr>
 </tbody></table></div>
 <p id="ko-basis"><strong>처리 근거:</strong> EU·EEA·영국·스위스에서는 동의가 있을 때만 처리합니다(아래 참고). 그 밖의 지역에서는 앱을 유지하고 고치는 데 필요한 가명의 기술 데이터로 한정해 기본으로 켜 두며(한국: 개인정보 보호법 제15조 제1항 제6호, 그 밖의 지역: 법이 정하는 경우 정당한 이익), 언제든 끌 수 있습니다. Android의 광고 성과 측정(<a href="#ko-ads">광고 성과 측정</a> 참고)도 그 지역에서는 저희 광고를 재기 위해 기본으로 켜 두며, 따로 언제든 끌 수 있습니다.</p>
 
@@ -201,7 +201,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 <p>저희는 구글 애즈로 앱을 광고합니다. 광고가 설치나 무료 체험으로 이어졌는지 알기 위해, Android 앱은 Google Analytics가 위 이벤트와 함께 폰의 <strong>광고 ID</strong>를 쓰도록 하고, 그 결과가 저희 구글 애즈 계정에 전환으로 잡힙니다. Google 동의 모드로는 "광고 저장"과 "광고용 사용자 데이터"를 허용하는 것이고, "광고 개인화"는 항상 거부합니다. 그래서 이 데이터로 맞춤 광고를 보여 주거나 광고 대상 목록을 만들지 않으며, 앱 안에도 광고가 없습니다.</p>
 <ul>
 <li><strong>EU·EEA·영국·스위스 밖에서만.</strong> 이 지역에서는 사용 통계에 동의해도 광고 측정을 하지 않고, 아래 스위치도 보이지 않습니다.</li>
-<li><strong>사용 통계가 켜져 있고</strong>, 앱의 개인정보 창(방패 버튼)의 <strong>광고 성과 측정</strong> 스위치가 켜져 있을 때만. 끄기 전까지 켜져 있으며, 끄면 그 순간부터 광고 ID를 쓰지 않고 사용 통계는 설정한 그대로입니다.</li>
+<li><strong>사용 통계가 켜져 있고</strong>, 앱의 개인정보 창(<a href="#ko-controls">여는 방법</a>)의 <strong>광고 성과 측정</strong> 스위치가 켜져 있을 때만. 끄기 전까지 켜져 있으며, 끄면 그 순간부터 광고 ID를 쓰지 않고 사용 통계는 설정한 그대로입니다.</li>
 <li>Android 설정(폰에 따라 설정 › Google › 모든 서비스 › 광고, 또는 설정 › 개인정보 보호 › 광고)에서 광고 ID를 재설정하거나 삭제할 수도 있습니다.</li>
 <li>iPhone에는 해당하지 않습니다. iPhone 앱은 광고 ID를 쓰지 않습니다.</li>
 </ul>
@@ -222,7 +222,7 @@ td{hyphens:auto;-webkit-hyphens:auto}
 </ul>
 
 <h2 id="ko-controls">전송 끄기와 데이터 삭제</h2>
-<p>화면 오른쪽 위 무음 버튼 옆의 <strong>방패 버튼</strong>을 누르면 <strong>개인정보</strong> 창이 열립니다.</p>
+<p>1.3.0부터는 메인 화면에서 스킨 화면을 열고 맨 아래 <strong>개인정보</strong>를 누르면 <strong>개인정보</strong> 창이 열립니다. 1.2.0까지는 화면 오른쪽 위 무음 버튼 옆의 <strong>방패 버튼</strong>을 누르면 열립니다.</p>
 <ul>
 <li><strong>사용 통계·오류 보고 보내기</strong>(스위치): 끄면 그 순간부터, 그리고 이후 앱을 열 때마다 사용 통계와 오류 보고를 보내지 않으며, 폰에 남아 아직 보내지 않은 오류 보고는 지웁니다. 꺼 둔 채 앱을 열면 Android와 iPhone 모두 Google로 아무 연결도 하지 않습니다(iPhone에서는 Firebase를 아예 시작하지 않습니다). 예외: 전에 보낸 적이 있는데 아래 삭제를 요청하면, 예전 식별자를 지우려고 Firebase에 연결합니다(iPhone에서는 그러려고 Firebase를 시작하며, 앱을 닫을 때까지 켜져 있습니다). 켜든 끄든 타이머는 똑같이 쓸 수 있고, 언제든 다시 켤 수 있습니다. 아래의 데이터 삭제는 전송을 끄지 않으니, 끄려면 이 스위치를 쓰세요.</li>
 <li><strong>광고 성과 측정</strong>(스위치, Android만, EU·EEA·영국·스위스 밖에서만): 끄면 저희 광고를 재는 데 광고 ID를 더는 쓰지 않습니다(<a href="#ko-ads">광고 성과 측정</a> 참고). 사용 통계를 끄면 아무것도 보내지 않으므로 이 스위치는 흐려집니다.</li>
